@@ -1,0 +1,20 @@
+{
+  "bounds_origin": [
+    -1.3113021850585938e-06,
+    19.876883506774902,
+    -9.5367431640625e-07
+  ],
+  "half_extent": [
+    3.1286908388137817,
+    0.12311649322509766,
+    3.1286916732788086
+  ],
+  "texture_size": [
+    256,
+    512
+  ],
+  "mesh_class": "StaticMesh",
+  "ripple_class": "/Game/Mods/AESM/FX/BP_AESM_Ripple.BP_AESM_Ripple_C",
+  "material": "/Game/Mods/AESM/FX/M_AESM_Ripple.M_AESM_Ripple",
+  "obj_export": true
+}

@@ -1,0 +1,131 @@
+{
+  "task": "F36-H1-01_XSWL",
+  "renderer": "Blender 5.2.1 LTS / Cycles (offline, CPU class)",
+  "blend": "OUTPUT/source/XSWL_ElectricBeam_F36-H1.blend",
+  "settings": {
+    "candidate_blend": "XSWL_ElectricBeam_F36-H1.blend",
+    "exposure_ev": -0.5,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "dark_world_color": [
+      0.004,
+      0.008,
+      0.015
+    ],
+    "brightness": 1.0,
+    "halo_opacity": 1.0,
+    "bloom": {
+      "type": "Fog Glow",
+      "quality": "High",
+      "threshold": 0.85,
+      "strength": 0.9,
+      "size": 0.8
+    },
+    "stills": {
+      "width": 1720,
+      "height": 360,
+      "samples": 64
+    },
+    "animation": {
+      "width": 1280,
+      "height": 268,
+      "samples": 24,
+      "fps": 24,
+      "frames": 72,
+      "fade_seconds": 3.0,
+      "fade_curve": "smoothstep"
+    },
+    "join": {
+      "width": 1720,
+      "height": 360,
+      "samples": 48,
+      "ortho_side": 335,
+      "ortho_oblique": 306,
+      "closeup_width": 1720,
+      "closeup_height": 520,
+      "closeup_ortho": 48,
+      "closeup_samples": 48
+    },
+    "day_backdrop": {
+      "top": [
+        0.045,
+        0.14,
+        0.36
+      ],
+      "mid": [
+        0.1,
+        0.25,
+        0.49
+      ],
+      "horizon": [
+        0.24,
+        0.37,
+        0.54
+      ],
+      "cloud": [
+        0.4,
+        0.52,
+        0.66
+      ],
+      "cloud_amount": 0.35
+    }
+  },
+  "join_check": {
+    "seam_x_blender": 160.0,
+    "gap_blender": 0.0,
+    "same_linked_mesh_data": true,
+    "same_material_slot_names": true,
+    "spring_phase_u0": 0.5877852522924731,
+    "spring_phase_u1": 0.5877852522924673
+  },
+  "animation": {
+    "frames": 72,
+    "fps": 24,
+    "duration_seconds": 3.0,
+    "curve": "fade = 1 - smoothstep(0, 1, frame/(frames-1))",
+    "first_frame": "decay_first.png",
+    "last_frame": "decay_last.png",
+    "last_frame_expected": "background only (Fade = 0, every slot transparent)",
+    "frame_directory": "E:/AceCombat Programs/DeepSeek's Workspace/F36-H1-01_XSWL/01_XSWL/work/preview_cache/decay_frames",
+    "video": "decay_3s.mp4",
+    "video_bytes": 245657,
+    "validation": {
+      "frame_count": 72,
+      "fps": 24,
+      "duration_seconds": 3.0,
+      "fade_curve": "smoothstep 1 -> 0 over frame/(frames-1)",
+      "first_frame_mean_luma_8bit": 26.7158,
+      "first_frame_stddev_8bit": 50.4146,
+      "last_frame_mean_luma_8bit": 3.8361,
+      "last_frame_stddev_8bit": 0.4225,
+      "mean_luma_monotonic_decay": true,
+      "last_frame_blank_test_stddev_le_0.75": true,
+      "last_frame_note": "last frame is background only; Fade=0 makes all additive slots transparent",
+      "video": "decay_3s.mp4",
+      "video_bytes": 245657
+    }
+  },
+  "generated_preview_files": [
+    "dark_oblique.png",
+    "dark_side.png",
+    "day_oblique.png",
+    "day_side.png",
+    "decay_3s.mp4",
+    "decay_contact_sheet.png",
+    "decay_first.png",
+    "decay_last.png",
+    "halo_off_dark_oblique.png",
+    "halo_off_dark_side.png",
+    "halo_off_day_oblique.png",
+    "halo_off_day_side.png",
+    "halo_on_off_closeup.png",
+    "halo_on_off_sheet.png",
+    "join_closeup_dark.png",
+    "join_dark_oblique.png",
+    "join_dark_side.png",
+    "join_overview.png",
+    "views_dark_day_sheet.png"
+  ],
+  "status": "offline Cycles previews only; no UE preview and no in-game verification",
+  "elapsed_seconds": 186.4
+}

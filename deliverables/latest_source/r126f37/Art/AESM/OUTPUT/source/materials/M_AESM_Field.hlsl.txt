@@ -1,0 +1,47 @@
+/*
+ * F36-H1 / 02_AESM candidate field materials
+ * UE 5.4, Surface / Translucent / Unlit / TwoSided
+ *
+ * 1) M_AESM_Field_Shell  (sphere shell, 600 m radius)
+ *    Emissive Color = ShellTint (VectorParameter)
+ *    Opacity custom node inputs:
+ *      Time             Time node (seconds)
+ *      ShellOpacity     ScalarParameter 0.18
+ *      PulseAmplitude   ScalarParameter 0.12
+ *      PulsePeriod      ScalarParameter 2.4
+ *      PulsePhase       ScalarParameter 0.0 (radians)
+ *      FieldOpacityScale ScalarParameter 1.0 (0 = off / fade)
+ *    At Time=0, Phase=0 the opacity is exactly 0.18.
+ *    Pulse is opacity-only; the 600 m radius is unchanged.
+ *    Preview shows ONE shell surface; the UE material is TwoSided, so an
+ *    external view adds the far surface as a faint second layer.
+ *
+ * 2) M_AESM_Field_Ring  (instanced twice: Ring A / Ring B)
+ *    Ring local plane XY, normal +Z; UV.y = 0 inner edge .. 1 outer edge.
+ *    The mesh geometry rotates; the material only pulses/fades.
+ *    Custom node inputs:
+ *      UV, RingTint (float3), RingOpacity (float), Time, PulseAmplitude,
+ *      PulsePeriod, PulsePhase, FieldOpacityScale
+ *
+ * No ripple parameter, texture or material function is referenced here.
+ * The 2.4 s pulse is independent from the ripple's 0..2.5 s envelope.
+ */
+
+// ---------------------------------------------------------------------------
+// M_AESM_Field_Shell / Opacity
+// ---------------------------------------------------------------------------
+float pulse = 1.0 + PulseAmplitude * sin(6.28318530718 * Time / max(PulsePeriod, 0.01) + PulsePhase);
+return saturate(ShellOpacity * pulse * FieldOpacityScale);
+
+// ---------------------------------------------------------------------------
+// M_AESM_Field_Ring / Emissive Color
+// ---------------------------------------------------------------------------
+float edge = smoothstep(0.0, 0.18, UV.y) * (1.0 - smoothstep(0.82, 1.0, UV.y));
+return RingTint * (0.85 + 0.15 * edge);
+
+// ---------------------------------------------------------------------------
+// M_AESM_Field_Ring / Opacity
+// ---------------------------------------------------------------------------
+float edge = smoothstep(0.0, 0.18, UV.y) * (1.0 - smoothstep(0.82, 1.0, UV.y));
+float pulse = 1.0 + PulseAmplitude * sin(6.28318530718 * Time / max(PulsePeriod, 0.01) + PulsePhase);
+return saturate(RingOpacity * edge * pulse * FieldOpacityScale);

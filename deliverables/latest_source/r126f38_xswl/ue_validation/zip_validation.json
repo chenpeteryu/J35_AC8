@@ -1,0 +1,25 @@
+{
+  "zip": "AC8J35-Loader-Test-r126F38-XSWL.zip",
+  "zip_bytes": 61814433,
+  "zip_sha256": "6e735882c313dca21d6b5eefc363dcc7310edadf6b429f30bd29d5318a2066b1",
+  "members": 52,
+  "base_members": 50,
+  "added": [
+    "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/XSWLBeam/XSWLBeam_P.utoc",
+    "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/XSWLBeam/XSWLBeam_P.ucas"
+  ],
+  "removed": [],
+  "changed_base_members": [
+    "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_launch_visuals.lua"
+  ],
+  "lua_changed": true,
+  "new_container_utoc_sha256": "2b8b62ed65084f6327811c88be34f273e8a8d5cf6caec264f6089ffd23db14e7",
+  "new_container_ucas_sha256": "585636f3aa3b88b0e9180850d0e45a02019dc8d26ad5b1ca3f9916e56b5542ba",
+  "container_export_bundles": [
+    "1acd602c9a2c55f200000001",
+    "21659e7fff72363600000001",
+    "d46a5f91510d058600000001",
+    "eb888e3a36d620cf00000001",
+    "fce60e258813e17c00000001"
+  ]
+}

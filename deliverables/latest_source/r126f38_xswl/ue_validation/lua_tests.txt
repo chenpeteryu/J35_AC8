@@ -1,0 +1,2 @@
+XSWL_LUA_VISUALS_TEST_OK {'created': 35, 'setFade': 20, 'destroyed': 35, 'dmi': 4, 'setMaterial': 140}
+XSWL_LUA_VISUALS_TEST_NOTES 13 log lines

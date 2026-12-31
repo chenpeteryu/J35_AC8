@@ -1,0 +1,19 @@
+{
+  "file": "T_AESM_Ripple_Radial.png",
+  "size": [
+    1024,
+    8
+  ],
+  "pixel_format": "RGB8, linear (sRGB OFF)",
+  "channels": {
+    "R": "ring core mask",
+    "G": "soft glow mask",
+    "B": "dark separation (ink) mask"
+  },
+  "address": "Clamp (X and Y)",
+  "filter": "Bilinear (rows are identical)",
+  "mip": "NoMipmaps",
+  "radial_mapping": "column / 1023 = normalised profile radius; sample at V=0.5",
+  "notes": "All rows identical so the shader can sample (r, 0.5); R/G/B are mask data, not colour.",
+  "source": "aesm_design.ripple_profile_quantised()"
+}

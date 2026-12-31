@@ -1,0 +1,10 @@
+import unreal as u
+m=u.load_asset('/Game/NukeBaked/M_J35E1')
+a=u.get_editor_subsystem(u.EditorActorSubsystem).spawn_actor_from_class(u.HeterogeneousVolume,u.Vector(0,0,69250),u.Rotator(roll=-90))
+c=a.get_component_by_class(u.HeterogeneousVolumeComponent)
+c.set_editor_property('pivot_at_centroid',True)
+c.set_material(0,m)
+c.set_world_scale3d(u.Vector(1062.5,138500/224,1062.5))
+c.set_playing(False)
+c.set_frame(156)
+u.log('E1CHECK '+str(a.get_actor_bounds(False))+' '+str(c.get_editor_property('volume_resolution'))+' '+str(c.get_editor_property('end_frame'))+' '+str(c.get_material(0)))

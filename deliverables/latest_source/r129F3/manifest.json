@@ -1,0 +1,594 @@
+{
+  "version": "r129F3",
+  "sha256": "a08beac6031ea1d86562069a676f8873f90213d5361a82a3288a114873bbf3ac",
+  "files": [
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/aesm_field.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "dca3c79c95be87b03345f3f8f01ecb69bdd41a36d13ef8984a39af4e43a335b8"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/aesm_fx.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "88e2903ba75db3625e610ef3fbab4da42428b031bb91ca3fa377e75ee76a2765"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/aesm_runtime.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        15,
+        22
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "335fd21152a82f0cef8c53a902d5f6bcdb17216ed722d583e4dda70fe3ac4044"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/aircraft_registry.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        15,
+        22
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "e413eae37397f544385e3b9c2a985989fba632ee1f4ad04912881297d7b56785"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/bay_visuals.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        16,
+        58,
+        4
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "9a680718efe654cb56055343155b196fc6fce58730f9f3ae25050d77d0ceff96"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/canopy_motion.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        11,
+        38
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "1b8c2f71629d38894706d7469c5797e8700d61371aabb4a19029cc3687b6f458"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/gear_motion.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        14,
+        14
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "82fed7966ac6127b5db29140156f5f7bd5efc4509e6da7b96f81189f3c5d72b7"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/hangar_mount_visuals.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "5dea0d7a3112868c7951d00f6a524190dffa1429496e0aaeee3aa063eb964519"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/main.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        19,
+        44,
+        6
+      ],
+      "system": 0,
+      "attr": 25165824,
+      "sha256": "7b610c798498156eeb14d706c57a08318263ab4b3ab030da76bc252062e68729"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/nuke_config.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "b8cc90477b973f4de9afa061f04d8b0572a1588c872b371bb0ddbed760ded9c9"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/nuke_launcher.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        19,
+        44,
+        2
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "2318eb53926219e575643dd58043eeb1e50615bde3b7450320f1715bada450b1"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/nuke_runtime.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        19,
+        44,
+        2
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "c22c6bb2b1b49fb12324e9bdedffdca39b9c953c0b04b03e354fa3e42a8ab020"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/pl10_mount_visuals.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "9dc5be56b5855f22c0fd3346be1aa5c9fc460a9c0aebb3264c445faf8112b0fe"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/registration.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "1ee262249852d3de6890ed4d42f793f8c4421d03adae620a29ee6ba62b663999"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/sp_rails.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        16,
+        58,
+        4
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "3400c4fa6a6d7f626bc09c9fee890249069e1c24f278a2004ca5cba10f64d5ae"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/sp_scene.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "fa3168d2e1300b0728a65ffdca52d74244f35feadb03639c2235366f0383b461"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/special_mount_visuals.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        38,
+        16
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "51093274ec33e4480e760728fa9676e6dc816ceeba91d0632370a9ae0552918a"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_config.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "eb5dc61514c91618134dd47348cecb1f900af9cf2de08a84629f8b5b9d2d638f"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_launch_visuals.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        14,
+        14
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "37eb9cb8b047cb408ac80e52911cf39b9a842a066a1e07871d0c1e7ca2d939ac"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_launcher.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "ee81bcd26b6b6f56b9ddcb6ff01bd1662a98a3e93247ed8cd710179158ab4d96"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_missile_tuning.lua",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        11,
+        38
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "15afdb39bfe1dee282f93512e183515fa1de40dc9e2dde7b791ee8d083528e31"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_registration.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "e5e27430be35b7780d2fc8ef5e23be3c4e51093dcacf0fda8ef03eb1c4d89114"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_single_seeker.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "19013d2d71424efbf1e47d3b89016f5fbd2807b5109c2f1b3dbe0b03ddb7ac0d"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/xswl_weapon_identity.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "66d2af50911b400f0782e15ec39a0710f634d8fae3f6329af08fe5d7a433ea7d"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/enabled.txt",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/AC8J35Registration_P.ucas",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        28,
+        28
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "49c605f2e6d38e87148e8cb6b843965cdbd538152fe835f3ee1a616b58c4f112"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/AC8J35Registration_P.utoc",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        28,
+        28
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "e2d1c8ce6a62599e3a671c4618e59cbda3e0d34d5b4d08ba0f1a5f685708309e"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/AESM_P.ucas",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "c60015b963b10c88acef002af9ad4abbafe42d81994e2e1eaf7df1f317efd5e0"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/AESM_P.utoc",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "9e85e12f78e4ea8e8346caf1518398a80e3d29ea6ed221677999680b6665c3d7"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35CanopyLid_P.pak",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35CanopyLid_P.ucas",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "945e66d5109ec14b3b909fe7c33fd5f787680a4424ee8bf4098371400c9c5290"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35CanopyLid_P.utoc",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "88494bf8a93d33d1305502d0401e37348f5902ce8f05ca68aa9edee728f93b00"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35Flight_P.pak",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        28,
+        28
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35Flight_P.ucas",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        26,
+        16
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "be07be109861506d1dbf2d8ef7d1b598fd24b609fb03eb60c68e6faf81d46988"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35Flight_P.utoc",
+      "date": [
+        2026,
+        12,
+        27,
+        17,
+        26,
+        16
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "ea04cdfe2840adad3c3881fe94eaf694f7ce00defcdaf260128d1f6f02c91c18"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35GearNative_P.pak",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35GearNative_P.ucas",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "c6d2d380817723727f2abd57ac3fde3878705e8ff7bb1e64852b986ad8008711"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35GearNative_P.utoc",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "fba6d03cbf8bd0ca528a0f06661e62b2653882eea50e9f85971359493de96275"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35SPRack_P.pak",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35SPRack_P.ucas",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "4536ed92f870350cd469209936cc301508ee84ff06efab9082df0a5df6a75d71"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/IoStoreLoaderMod/AC8J35/J35SPRack_P.utoc",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "c6c840cc73f90ec77e73a29d0ea025d1b0af054f5bdb83199c729237249b3cb3"
+    },
+    {
+      "name": "Game/Binaries/Win64/ue4ss/Mods/AC8J35/Scripts/esys.lua",
+      "date": [
+        2026,
+        12,
+        20,
+        16,
+        37,
+        40
+      ],
+      "system": 0,
+      "attr": 2176188416,
+      "sha256": "de1c4cca07241399b085fc13bbdcb8370b6d334b75805e34bd439966e95cbc44"
+    }
+  ]
+}

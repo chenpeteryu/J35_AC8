@@ -1,0 +1,343 @@
+{
+  "task": "F36-H1 / 02_AESM",
+  "target_resources": [
+    "BP_AESM_Ripple",
+    "BP_AESM_Field"
+  ],
+  "units": {
+    "UE": "1 uu = 1 cm",
+    "source": "metres in Python; OBJ meshes in centimetres"
+  },
+  "preview": {
+    "exposure_ev": 0.0,
+    "ripple_world_width_m": 40.0,
+    "ripple_world_height_m": 30.0,
+    "field_world_width_m": 1800.0,
+    "field_world_height_m": 1350.0,
+    "projection": "orthographic",
+    "composition": "linear-light alpha blend, then sRGB display; no bloom, no auto exposure",
+    "note": "offline software preview, not a UE render and not an in-game capture"
+  },
+  "ripple": {
+    "material": "M_AESM_Ripple",
+    "mesh": "SM_AESM_Ripple_Card",
+    "texture": "T_AESM_Ripple_Radial",
+    "lifetime_s": 3.0,
+    "curve_source": "reference/r73_curve.lua.txt (unchanged)",
+    "keyframes": [
+      {
+        "t_s": 0.0,
+        "ripple_size": 0.333333,
+        "ripple_magnitude": 0.0,
+        "outer_radius_preview_m": 5.04,
+        "visible": false
+      },
+      {
+        "t_s": 0.5,
+        "ripple_size": 0.348449,
+        "ripple_magnitude": 1.0,
+        "outer_radius_preview_m": 5.269,
+        "visible": true
+      },
+      {
+        "t_s": 1.1,
+        "ripple_size": 0.423265,
+        "ripple_magnitude": 0.431177,
+        "outer_radius_preview_m": 6.4,
+        "visible": true
+      },
+      {
+        "t_s": 1.65,
+        "ripple_size": 0.570272,
+        "ripple_magnitude": 0.139065,
+        "outer_radius_preview_m": 8.623,
+        "visible": true
+      },
+      {
+        "t_s": 2.05,
+        "ripple_size": 0.737911,
+        "ripple_magnitude": 0.034925,
+        "outer_radius_preview_m": 11.157,
+        "visible": true
+      },
+      {
+        "t_s": 2.5,
+        "ripple_size": 1.0,
+        "ripple_magnitude": 0.0,
+        "outer_radius_preview_m": 15.12,
+        "visible": false
+      },
+      {
+        "t_s": 3.0,
+        "ripple_size": 1.0,
+        "ripple_magnitude": 0.0,
+        "outer_radius_preview_m": 15.12,
+        "visible": false
+      }
+    ],
+    "geometry": {
+      "card_radius_m": 21.0,
+      "card_radius_cm": 2100.0,
+      "local_plane": "XZ",
+      "front_axis": "+Y",
+      "pivot": "centre (0,0,0)",
+      "uv": "UV.x = angle/2pi; UV.y = normalised radius 0..1",
+      "two_sided": true,
+      "legacy_center_offset_cm": 19.88,
+      "legacy_uv_v_max": 0.049805
+    },
+    "outer_ring_fraction": 0.72,
+    "preview_outer_radius_formula": "21 m * RippleSize * 0.72",
+    "world_radius_contract": "visible outer ring radius = actor_uniform_scale * 21 m * 0.72 * RippleSize",
+    "material_mode": {
+      "blend": "Translucent",
+      "shading": "Unlit",
+      "two_sided": true,
+      "shadow_cast": false,
+      "emissive_output": "RippleRadial custom node",
+      "opacity_output": "RippleOpacity custom node"
+    },
+    "parameters": {
+      "Tint": {
+        "type": "vector3 linear",
+        "default": [
+          0.07227185,
+          0.80695226,
+          1.0
+        ],
+        "srgb_hex": "#4CE8FF"
+      },
+      "TintInner": {
+        "type": "vector3 linear",
+        "default": [
+          0.15896084,
+          0.59720179,
+          1.0
+        ],
+        "srgb_hex": "#6FCBFF"
+      },
+      "InkTint": {
+        "type": "vector3 linear",
+        "default": [
+          0.00151763,
+          0.00856813,
+          0.02217388
+        ],
+        "srgb_hex": "#051729"
+      },
+      "Opacity": {
+        "type": "scalar",
+        "default": 1.0,
+        "range": [
+          0,
+          1
+        ]
+      },
+      "RippleMagnitude": {
+        "type": "scalar",
+        "default": 1.0,
+        "range": [
+          0,
+          1
+        ],
+        "animated": true
+      },
+      "RippleSize": {
+        "type": "scalar",
+        "default": 1.0,
+        "range": [
+          0.001,
+          4
+        ],
+        "animated": true,
+        "note": "dimensionless envelope 0.333..1.0; do not pass a metre value"
+      },
+      "Pulse": {
+        "type": "scalar",
+        "default": 1.0,
+        "range": [
+          0,
+          1
+        ],
+        "note": "visibility multiplier included in opacity"
+      },
+      "UvRadialSpan": {
+        "type": "scalar",
+        "default": 1.0,
+        "note": "1.0 for the candidate mesh; 0.049805 only for the legacy mesh"
+      },
+      "RippleTex": {
+        "type": "texture2d",
+        "default": "T_AESM_Ripple_Radial"
+      }
+    },
+    "profile": {
+      "texture_size": [
+        1024,
+        8
+      ],
+      "channels": [
+        "R core",
+        "G glow",
+        "B ink"
+      ],
+      "colorspace": "linear, sRGB OFF",
+      "masks": {
+        "outer_core": "smoothstep(0.665,0.695,r)*(1-smoothstep(0.745,0.785,r))",
+        "inner_core": "smoothstep(0.385,0.405,r)*(1-smoothstep(0.450,0.480,r))",
+        "outer_glow": "smoothstep(0.585,0.665,r)*(1-smoothstep(0.780,0.930,r))",
+        "inner_glow": "smoothstep(0.290,0.385,r)*(1-smoothstep(0.510,0.600,r))",
+        "outer_ink": "smoothstep(0.640,0.675,r)*(1-smoothstep(0.775,0.820,r))",
+        "inner_ink": "smoothstep(0.360,0.388,r)*(1-smoothstep(0.472,0.510,r))",
+        "combine": "core=max(outer_core,0.78*inner_core); glow=max(outer_glow,0.55*inner_glow); ink=max(outer_ink,0.80*inner_ink)"
+      },
+      "opacity": {
+        "peak_alpha": 0.7732,
+        "formula": "1-(1-0.64*core*m)*(1-0.10*glow*m)*(1-0.30*ink*m), m=saturate(Magnitude*Pulse*Opacity)",
+        "center_alpha": 0.0
+      },
+      "emissive_formula": "hot=lerp(Tint,TintInner,1-smoothstep(0.40,0.56,r)); col=lerp(InkTint,hot,saturate(1.15*core+0.35*glow)); col*=0.90+0.55*core"
+    }
+  },
+  "field": {
+    "actor": "BP_AESM_Field",
+    "independent": true,
+    "toggle": "component visibility or FieldOpacityScale=0; never coupled to BP_AESM_Ripple",
+    "radius_m": 600.0,
+    "radius_cm": 60000.0,
+    "mesh": {
+      "shell": "SM_AESM_Field_Sphere",
+      "rings": "SM_AESM_Field_Ring"
+    },
+    "materials": {
+      "shell": "M_AESM_Field_Shell",
+      "ring": "M_AESM_Field_Ring (two instances with different RingTint/RingOpacity)"
+    },
+    "pulse": {
+      "period_s": 2.4,
+      "amplitude_relative": 0.12,
+      "formula": "1 + 0.12*sin(2*pi*t/2.4)",
+      "t0_value": 1.0,
+      "shell_opacity_range": [
+        0.1584,
+        0.2016
+      ],
+      "note": "opacity pulse only; radius fixed at 600 m"
+    },
+    "shell": {
+      "parameters": {
+        "ShellTint": {
+          "type": "vector3 linear",
+          "default": [
+            0.04817182,
+            0.27467731,
+            0.47932018
+          ],
+          "srgb_hex": "#3E8FB8"
+        },
+        "ShellOpacity": {
+          "type": "scalar",
+          "default": 0.18,
+          "note": "initial 0.18"
+        },
+        "PulseAmplitude": {
+          "type": "scalar",
+          "default": 0.12
+        },
+        "PulsePeriod": {
+          "type": "scalar",
+          "default": 2.4
+        },
+        "PulsePhase": {
+          "type": "scalar",
+          "default": 0.0
+        },
+        "FieldOpacityScale": {
+          "type": "scalar",
+          "default": 1.0,
+          "range": [
+            0,
+            1
+          ]
+        }
+      },
+      "opacity_formula": "saturate(ShellOpacity * (1 + PulseAmplitude*sin(2*pi*Time/PulsePeriod + PulsePhase)) * FieldOpacityScale)",
+      "preview_note": "preview displays one shell surface at 0.18; UE material is TwoSided and adds a faint rear surface when seen from outside"
+    },
+    "rings": {
+      "count": 2,
+      "rotation_about": "field local Z",
+      "angular_speed_deg_s": 12.0,
+      "direction": {
+        "A": "+12 deg/s",
+        "B": "-12 deg/s"
+      },
+      "initial_tilt_roll_deg": {
+        "A": 25.0,
+        "B": -25.0
+      },
+      "initial_yaw_deg": {
+        "A": 0.0,
+        "B": 90.0
+      },
+      "ring_width_m": 8.0,
+      "ring_outer_radius_m": 600.0,
+      "ring_inner_radius_m": 592.0,
+      "ring_local_plane": "XY, normal +Z",
+      "transform_order": "Rz(Yaw(t)) * Rx(Roll) applied to the ring plane",
+      "opacity": {
+        "A": 0.34,
+        "B": 0.26
+      },
+      "tints": {
+        "A": {
+          "linear": [
+            0.21223076,
+            0.81484657,
+            1.0
+          ],
+          "srgb_hex": "#7FE9FF"
+        },
+        "B": {
+          "linear": [
+            0.38132601,
+            0.57758044,
+            1.0
+          ],
+          "srgb_hex": "#A6C8FF"
+        }
+      },
+      "pulse": "same 2.4 s opacity pulse as the shell",
+      "parameters": {
+        "RingTint": "vector3 linear (per instance)",
+        "RingOpacity": "scalar (0.34 A / 0.26 B)",
+        "PulseAmplitude": 0.12,
+        "PulsePeriod": 2.4,
+        "PulsePhase": 0.0,
+        "FieldOpacityScale": 1.0
+      }
+    }
+  },
+  "legacy_reference": {
+    "assets": [
+      "BP_AESM_Ripple",
+      "M_AESM_Ripple",
+      "SM_AESM_Ripple",
+      "T_AESM_Ripple"
+    ],
+    "old_mesh_uv_v": [
+      0.0,
+      0.049805
+    ],
+    "old_texture_size": [
+      256,
+      512
+    ],
+    "old_bounds_origin_cm": [
+      -1.3113021850585938e-06,
+      19.876883506774902,
+      -9.5367431640625e-07
+    ],
+    "note": "analysis reference only; candidate material has its own normalised UV mesh"
+  }
+}

@@ -1,0 +1,5 @@
+# r126F21 · 2026-12-16
+最终目标为消除全部 Su-57 引用。当前只处理起落架与外罩。驾驶员视角、机身动画图和操控面保持现有状态。
+在 J35_AC8 下运行 python -B deliverables/latest_source/r126f21/test.py 和 python -B deliverables/latest_source/r126f21/build_release.py。需要 tools/lua_test、archive/r126F20 包和校验、此目录 Game 全部脚本与 gear_container。构建脚本从 F20 保留罩盖资源和非目标文件，替换登记容器并加入原生起落架。diff 存于 archive/r126F20。用专用管理工具整包替换，不叠装。
+源资产重建：使用 j35-native-audit/build_native_gear_fbx_units_candidate.py 的 Blender 输出（已复制为本目录 SK_J35_GearNative.fbx），在 UE 5.4 Live.uproject 用 -run=pythonscript -script= 依次执行本目录 import_native_gear.py 和 check_native_gear_contract.py，再 -run=cook -targetplatform=Windows -iterate -CookDir= 指向项目 Content/Mods/AC8J35/GearNative。临时目录、UserDir、abslog 均指定 E 盘。把 Cook 的六个文件覆盖到 stage/Live/Content/Mods/AC8J35/GearNative，保留 ABP。tools/retoc-v0.1.5/retoc.exe to-zen --version UE5_4 stage gear_container/J35GearNative_P.utoc 后 verify。登记蓝图与 ABP 沿用 archive/r126F19/source 构建，源码见 ../j35-native-audit/GearBinding。外罩源与烘焙见 ../../VisualAcceptance/Canopy/r126F14-1 和 ../r126f17。
+实测观察机库与滑行轮底、起降收放、罩盖关闭前半程静止及后半程动作、机库尾部与局内切换时有无多余架。按 F8 可作场景记录。机身信号、起落架辅助动画及地图实际地面高度未在游戏验证。

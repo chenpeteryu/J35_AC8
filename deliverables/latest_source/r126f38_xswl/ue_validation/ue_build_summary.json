@@ -1,0 +1,131 @@
+{
+  "engine": "5.4.4-35576357+++UE5+Release-5.4",
+  "materials": {
+    "M_XSWL_Beam_Core": {
+      "path": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Core.M_XSWL_Beam_Core",
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade"
+      ],
+      "vector_params": [
+        "Tint",
+        "CoreStop0",
+        "CoreStop1",
+        "CoreStop2",
+        "CoreStop3",
+        "CoreStop4"
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Halo": {
+      "path": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Halo.M_XSWL_Beam_Halo",
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "OpacityGain",
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "HaloOpacity"
+      ],
+      "vector_params": [
+        "Tint"
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Spring": {
+      "path": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Spring.M_XSWL_Beam_Spring",
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "WhitePulsePower",
+        "WhitePulseOffsetCycles",
+        "Turns",
+        "TubeShadeAmount"
+      ],
+      "vector_params": [
+        "Tint",
+        "WhiteTint"
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Arc": {
+      "path": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Arc.M_XSWL_Beam_Arc",
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "EndFadeUV"
+      ],
+      "vector_params": [
+        "Tint",
+        "ArcStop0",
+        "ArcStop1",
+        "ArcStop2",
+        "ArcStop3",
+        "ArcStop4"
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    }
+  },
+  "errors": [],
+  "mesh_slots": [
+    {
+      "imported_material_slot_name": "Core",
+      "material_slot_name": "Core",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Core.M_XSWL_Beam_Core' (0x00000406A0FC8C00) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Halo",
+      "material_slot_name": "Halo",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Halo.M_XSWL_Beam_Halo' (0x00000406AAE4E000) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Spring",
+      "material_slot_name": "Spring",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Spring.M_XSWL_Beam_Spring' (0x00000406ADF80000) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Arc",
+      "material_slot_name": "Arc",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Arc.M_XSWL_Beam_Arc' (0x00000406ADF80E00) Class 'Material'>"
+    }
+  ],
+  "mesh_bounds": {
+    "origin": [
+      7999.999983592565,
+      -43.457733154296875,
+      -71.90011596679688
+    ],
+    "extent": [
+      8000.000016407435,
+      589.6322326660156,
+      608.6851501464844
+    ]
+  },
+  "ok": true
+}

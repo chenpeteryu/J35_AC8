@@ -1,0 +1,385 @@
+{
+  "engine": "5.4.4-35576357+++UE5+Release-5.4",
+  "materials": {
+    "M_XSWL_Beam_Core": {
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade"
+      ],
+      "vector_params": [
+        "Tint",
+        "CoreStop0",
+        "CoreStop1",
+        "CoreStop2",
+        "CoreStop3",
+        "CoreStop4"
+      ],
+      "emissive_node_class": "MaterialExpressionCustom",
+      "emissive_node": {
+        "description": "XSWLCore",
+        "inputs": [
+          "Facing",
+          "CoreStop0",
+          "CoreStop1",
+          "CoreStop2",
+          "CoreStop3",
+          "CoreStop4",
+          "EmissiveGain",
+          "Brightness",
+          "Fade"
+        ],
+        "code": "\nfloat f = saturate(Facing);\nfloat3 c = lerp(CoreStop0.rgb, CoreStop1.rgb, saturate(f / 0.22));\nc = lerp(c, CoreStop2.rgb, saturate((f - 0.22) / 0.33));\nc = lerp(c, CoreStop3.rgb, saturate((f - 0.55) / 0.27));\nc = lerp(c, CoreStop4.rgb, saturate((f - 0.82) / 0.18));\nreturn c * (EmissiveGain * Brightness * Fade);\n"
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionFresnel",
+          "exponent": "1.0",
+          "base_reflect_fraction": "0.0"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "CoreStop0",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E4A78) {r: 0.560000, g: 0.860000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "CoreStop1",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E5C78) {r: 0.380000, g: 0.770000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "CoreStop2",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E5DF8) {r: 0.100000, g: 0.500000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "CoreStop3",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E5F78) {r: 0.025000, g: 0.220000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "CoreStop4",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E60F8) {r: 0.012000, g: 0.090000, b: 0.800000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "EmissiveGain",
+          "default_value": "3.4000000953674316"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Brightness",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Fade",
+          "default_value": "1.0"
+        }
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Halo": {
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "OpacityGain",
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "HaloOpacity"
+      ],
+      "vector_params": [
+        "Tint"
+      ],
+      "emissive_node_class": "MaterialExpressionCustom",
+      "emissive_node": {
+        "description": "XSWLHalo",
+        "inputs": [
+          "Facing",
+          "Tint",
+          "EmissiveGain",
+          "OpacityGain",
+          "Brightness",
+          "Fade",
+          "HaloOpacity"
+        ],
+        "code": "\nfloat f = saturate(Facing);\nfloat band = f * (1.0 - f);\nreturn Tint.rgb * (EmissiveGain * OpacityGain * Brightness * Fade * HaloOpacity * band);\n"
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionFresnel",
+          "exponent": "1.0",
+          "base_reflect_fraction": "0.0"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "Tint",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E6CF8) {r: 0.040000, g: 0.280000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "EmissiveGain",
+          "default_value": "2.200000047683716"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "OpacityGain",
+          "default_value": "3.200000047683716"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Brightness",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Fade",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "HaloOpacity",
+          "default_value": "1.0"
+        }
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Spring": {
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "WhitePulsePower",
+        "WhitePulseOffsetCycles",
+        "Turns",
+        "TubeShadeAmount"
+      ],
+      "vector_params": [
+        "Tint",
+        "WhiteTint"
+      ],
+      "emissive_node_class": "MaterialExpressionCustom",
+      "emissive_node": {
+        "description": "XSWLSpring",
+        "inputs": [
+          "UV",
+          "Facing",
+          "Tint",
+          "WhiteTint",
+          "EmissiveGain",
+          "Brightness",
+          "Fade",
+          "WhitePulsePower",
+          "WhitePulseOffsetCycles",
+          "Turns",
+          "TubeShadeAmount"
+        ],
+        "code": "\nfloat f = saturate(Facing);\nfloat phase = (UV.x * Turns - WhitePulseOffsetCycles) * 6.283185307179586;\nfloat pulse = pow(saturate(0.5 + 0.5 * cos(phase)), WhitePulsePower);\nfloat3 c = lerp(Tint.rgb, WhiteTint.rgb, pulse);\nfloat shade = 1.0 - TubeShadeAmount * f;\nreturn c * (EmissiveGain * Brightness * Fade * shade);\n"
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate",
+          "coordinate_index": "0"
+        },
+        {
+          "class": "MaterialExpressionFresnel",
+          "exponent": "1.0",
+          "base_reflect_fraction": "0.0"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "Tint",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E7A78) {r: 0.950000, g: 0.012000, b: 0.022000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "WhiteTint",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E7BF8) {r: 1.000000, g: 0.480000, b: 0.320000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "EmissiveGain",
+          "default_value": "2.3499999046325684"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Brightness",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Fade",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "WhitePulsePower",
+          "default_value": "8.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "WhitePulseOffsetCycles",
+          "default_value": "0.15000000596046448"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Turns",
+          "default_value": "8.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "TubeShadeAmount",
+          "default_value": "0.3499999940395355"
+        }
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    },
+    "M_XSWL_Beam_Arc": {
+      "blend_mode": "<BlendMode.BLEND_ADDITIVE: 3>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "EmissiveGain",
+        "Brightness",
+        "Fade",
+        "EndFadeUV"
+      ],
+      "vector_params": [
+        "Tint",
+        "ArcStop0",
+        "ArcStop1",
+        "ArcStop2",
+        "ArcStop3",
+        "ArcStop4"
+      ],
+      "emissive_node_class": "MaterialExpressionCustom",
+      "emissive_node": {
+        "description": "XSWLArc",
+        "inputs": [
+          "UV",
+          "Facing",
+          "ArcStop0",
+          "ArcStop1",
+          "ArcStop2",
+          "ArcStop3",
+          "ArcStop4",
+          "EmissiveGain",
+          "Brightness",
+          "Fade",
+          "EndFadeUV"
+        ],
+        "code": "\nfloat f = saturate(Facing);\nfloat3 c = lerp(ArcStop0.rgb, ArcStop1.rgb, saturate(f / 0.28));\nc = lerp(c, ArcStop2.rgb, saturate((f - 0.28) / 0.34));\nc = lerp(c, ArcStop3.rgb, saturate((f - 0.62) / 0.26));\nc = lerp(c, ArcStop4.rgb, saturate((f - 0.88) / 0.12));\nfloat e = max(EndFadeUV, 0.0001);\nfloat edge = smoothstep(0.0, e, UV.x) * smoothstep(0.0, e, 1.0 - UV.x);\nreturn c * (EmissiveGain * Brightness * Fade * edge);\n"
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate",
+          "coordinate_index": "0"
+        },
+        {
+          "class": "MaterialExpressionFresnel",
+          "exponent": "1.0",
+          "base_reflect_fraction": "0.0"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "ArcStop0",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E81F8) {r: 0.720000, g: 0.900000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "ArcStop1",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E8378) {r: 0.420000, g: 0.760000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "ArcStop2",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E84F8) {r: 0.120000, g: 0.440000, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "ArcStop3",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E87F8) {r: 0.025000, g: 0.200000, b: 0.950000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "ArcStop4",
+          "default_value": "<Struct 'LinearColor' (0x000009B78C4E8978) {r: 0.010000, g: 0.060000, b: 0.600000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "EmissiveGain",
+          "default_value": "2.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Brightness",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Fade",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "EndFadeUV",
+          "default_value": "0.029999999329447746"
+        }
+      ],
+      "stats": {
+        "vertex_instructions": 0,
+        "pixel_instructions": 0
+      }
+    }
+  },
+  "errors": [],
+  "mesh_slots": [
+    {
+      "imported_material_slot_name": "Core",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Core.M_XSWL_Beam_Core' (0x000009B77DDA0E00) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Halo",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Halo.M_XSWL_Beam_Halo' (0x000009B77CFE8C00) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Spring",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Spring.M_XSWL_Beam_Spring' (0x000009B78B9C7000) Class 'Material'>"
+    },
+    {
+      "imported_material_slot_name": "Arc",
+      "material_interface": "<Object '/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Arc.M_XSWL_Beam_Arc' (0x000009B787A94600) Class 'Material'>"
+    }
+  ],
+  "mesh_bounds": {
+    "origin": [
+      7999.999983592565,
+      -43.457733154296875,
+      -71.90011596679688
+    ],
+    "extent": [
+      8000.000016407435,
+      589.6322326660156,
+      608.6851501464844
+    ]
+  },
+  "ok": true
+}

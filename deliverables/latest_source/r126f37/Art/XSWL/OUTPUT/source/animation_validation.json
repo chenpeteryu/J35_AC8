@@ -1,0 +1,15 @@
+{
+  "frame_count": 72,
+  "fps": 24,
+  "duration_seconds": 3.0,
+  "fade_curve": "smoothstep 1 -> 0 over frame/(frames-1)",
+  "first_frame_mean_luma_8bit": 26.7158,
+  "first_frame_stddev_8bit": 50.4146,
+  "last_frame_mean_luma_8bit": 3.8361,
+  "last_frame_stddev_8bit": 0.4225,
+  "mean_luma_monotonic_decay": true,
+  "last_frame_blank_test_stddev_le_0.75": true,
+  "last_frame_note": "last frame is background only; Fade=0 makes all additive slots transparent",
+  "video": "decay_3s.mp4",
+  "video_bytes": 245657
+}

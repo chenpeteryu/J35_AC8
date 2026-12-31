@@ -1,0 +1,47 @@
+return function(bay,canopy,rearm,gear)
+local tick,hook,clock,slot,ground,visible,slide,plays= nil,nil,0,0,false,true,0,0
+FName=function(x)return x end
+StaticFindObject=function()return {} end
+LoopInGameThreadWithDelay=function(_,f)tick=f end
+RegisterHook=function(_,f)hook=f end
+FindAllOf=function()return {} end
+local function empty() end
+local o={CustomTimeDilation=1,GetAddress=function()return 12 end,GetFullName=function()return "BP_DisplayPlane_Test" end,
+GetGameTimeSinceCreation=function()return clock end,IsOnGround=function()return ground end,IsVisible=function()return visible end,
+IsPlayerControlled=function()return true end,IsLocallyControlled=function()return true end,
+K2_GetActorLocation=function()return {X=clock*12000,Y=0,Z=0} end,
+GetSocketTransform=function()return {Translation={X=559.21466-66.11768*slide}} end,
+GetMaterialIndex=function()return -1 end,DoesSocketExist=function()return true end,HideBoneByName=empty,
+GetPlayLength=function()return 3.5 end,SetPosition=function(self,x)self.pos=x end,SetVisibility=empty,
+SetCollisionEnabled=empty,SetSkeletalMeshAsset=empty,SetAnimationMode=empty,SetAnimation=empty,Stop=empty,
+K2_AttachToComponent=empty,K2_SetRelativeTransform=empty,SetPlayRate=empty,Play=function()plays=plays+1 end}
+o.AddComponentByClass=function()return o end
+o.PlaneBodyMesh=o
+local configs={GetArrayNum=function()return 5 end}
+for i,name in ipairs({'gun','BP_PL10_C','BP_AESM_C','BP_NUKE_C','BP_XSWL_C'})do
+ local c={ToString=function()return name end}
+ c.GetClass=function()return c end;c.GetFName=c.GetClass
+ configs[i]={WeaponClassDefaultObject=c}
+end
+local av={EquippedWeapons={Configs=configs},XSWLSelectedWeaponSlotV1=0}
+o.PlayerWeaponActivator=av
+local valid=function(x)return x~=nil end
+local load=function()return o end
+local watch,b=bay(load,valid,valid)
+watch(o,'Player'); tick();assert(o.pos==0)
+local ctx={get=function()return o end}
+hook(ctx);assert(o.pos==3.5)
+clock=1;tick();clock=1.2;tick();assert(o.pos==0)
+av.XSWLSelectedWeaponSlotV1=1;b.request(o,true);b.requestNuke(o,true);hook(ctx);tick();assert(o.pos==0)
+av.XSWLSelectedWeaponSlotV1=2;b.requestNuke(o,true);clock=2;tick();assert(o.pos>0)
+ground=true;tick();assert(o.pos==0)
+local e={};rearm(e,o);visible=false;clock=2.1;rearm(e,o);clock=3;rearm(e,o);assert(o.CustomTimeDilation==0.0001)
+visible=true;rearm(e,o);assert(o.CustomTimeDilation==1)
+watch=canopy(load,valid,nil,valid);watch(o);tick();assert(o.pos==0)
+for _,v in ipairs({1,0.9,0.95,0.5,0.1,0,0.01,0})do slide=v;tick() end
+assert(plays==1)
+o.LandingGearOnMesh={bHiddenInGame=true}
+o.GetGearDownRate=function()return 0.4 end
+o.SetHiddenInGame=empty
+watch=gear(load,valid,valid);watch(o,false);tick();assert(o.pos==3.5)
+end

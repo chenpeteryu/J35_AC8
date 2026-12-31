@@ -1,0 +1,39 @@
+{
+  "units": "centimetres (UE 5.4; 1 uu = 1 cm)",
+  "SM_AESM_Ripple_Card": {
+    "vertices": 65,
+    "uvs": 65,
+    "triangles": 64,
+    "radius_cm": 2100.0,
+    "radius_m": 21.0,
+    "plane": "XZ",
+    "front_axis": "+Y",
+    "up_hint": "+Z",
+    "pivot": "disc centre at local origin",
+    "uv": "UV.x = angle/2pi; UV.y = radius/radius_max (centre 0 -> rim 1)",
+    "normals": "+Y",
+    "winding_verified": true
+  },
+  "SM_AESM_Field_Sphere": {
+    "vertices": 1225,
+    "uvs": 1225,
+    "triangles": 2304,
+    "radius_cm": 60000.0,
+    "radius_m": 600.0,
+    "pivot": "sphere centre at local origin",
+    "normals": "outward"
+  },
+  "SM_AESM_Field_Ring": {
+    "vertices": 512,
+    "uvs": 512,
+    "triangles": 512,
+    "outer_radius_cm": 60000.0,
+    "inner_radius_cm": 59200.0,
+    "width_cm": 800.0,
+    "plane": "XY",
+    "normal": "+Z",
+    "uv": "UV.x = angle/2pi; UV.y = 0 inner .. 1 outer",
+    "winding_verified": true
+  },
+  "legacy_note": "Legacy SM_AESM_Ripple was 6.257 cm across, with a +19.88 cm Y offset and UV.y only 0..0.049805.  None of that is reused by the candidate meshes."
+}

@@ -1,0 +1,310 @@
+{
+  "ue_version": "5.4.4-35576357+++UE5+Release-5.4",
+  "assets": {
+    "M_AESM_Ripple": {
+      "stats": {
+        "num_vertex_shader_instructions": 318,
+        "num_pixel_shader_instructions": 141,
+        "num_samplers": 3,
+        "num_pixel_texture_samples": 0,
+        "num_vertex_texture_samples": 3
+      },
+      "blend_mode": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "Pulse",
+        "RippleSize",
+        "RippleMagnitude",
+        "Opacity",
+        "UvRadialSpan"
+      ],
+      "vector_params": [
+        "Tint",
+        "TintInner",
+        "InkTint"
+      ],
+      "texture_params": [
+        "RippleTex"
+      ],
+      "emissive_node": {
+        "node": "MaterialExpressionCustom_0",
+        "inputs": [
+          "UV",
+          "Tex",
+          "Tint",
+          "Pulse",
+          "Size",
+          "TintInner",
+          "InkTint",
+          "UvRadialSpan"
+        ],
+        "code_len": 397
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate"
+        },
+        {
+          "class": "MaterialExpressionTextureObjectParameter",
+          "parameter_name": "RippleTex",
+          "texture": "<Object '/Game/F36H1_Candidate/Textures/T_AESM_Ripple_Radial.T_AESM_Ripple_Radial' (0x000006C3DC453600) Class 'Texture2D'>",
+          "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_MASKS: 4>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "Tint",
+          "default_value": "<Struct 'LinearColor' (0x000006C3DC47EAF8) {r: 0.072272, g: 0.806952, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Pulse",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "RippleSize",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "TintInner",
+          "default_value": "<Struct 'LinearColor' (0x000006C3DC47C878) {r: 0.158961, g: 0.597202, b: 1.000000, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "InkTint",
+          "default_value": "<Struct 'LinearColor' (0x000006C3DC47E978) {r: 0.001518, g: 0.008568, b: 0.022174, a: 1.000000}>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "UvRadialSpan",
+          "default_value": "1.0"
+        }
+      ],
+      "opacity_node": {
+        "node": "MaterialExpressionCustom_1",
+        "inputs": [
+          "UV",
+          "Tex",
+          "Opacity",
+          "Size",
+          "Magnitude",
+          "Pulse",
+          "UvRadialSpan"
+        ],
+        "code_len": 381
+      },
+      "opacity_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate"
+        },
+        {
+          "class": "MaterialExpressionTextureObjectParameter",
+          "parameter_name": "RippleTex",
+          "texture": "<Object '/Game/F36H1_Candidate/Textures/T_AESM_Ripple_Radial.T_AESM_Ripple_Radial' (0x000006C3DC453600) Class 'Texture2D'>",
+          "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_MASKS: 4>"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Opacity",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "RippleSize",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "RippleMagnitude",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "Pulse",
+          "default_value": "1.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "UvRadialSpan",
+          "default_value": "1.0"
+        }
+      ]
+    },
+    "M_AESM_Field_Shell": {
+      "stats": {
+        "num_vertex_shader_instructions": 312,
+        "num_pixel_shader_instructions": 123,
+        "num_samplers": 3,
+        "num_pixel_texture_samples": 3,
+        "num_vertex_texture_samples": 0
+      },
+      "blend_mode": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "ShellOpacity",
+        "PulseAmplitude",
+        "PulsePeriod",
+        "PulsePhase",
+        "FieldOpacityScale"
+      ],
+      "vector_params": [
+        "ShellTint"
+      ],
+      "texture_params": [],
+      "opacity_node": {
+        "node": "MaterialExpressionCustom_0",
+        "inputs": [
+          "Time",
+          "ShellOpacity",
+          "PulseAmplitude",
+          "PulsePeriod",
+          "PulsePhase",
+          "FieldOpacityScale"
+        ],
+        "code_len": 162
+      },
+      "opacity_sources": [
+        {
+          "class": "MaterialExpressionTime"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "ShellOpacity",
+          "default_value": "0.18000000715255737"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulseAmplitude",
+          "default_value": "0.11999999731779099"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulsePeriod",
+          "default_value": "2.4000000953674316"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulsePhase",
+          "default_value": "0.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "FieldOpacityScale",
+          "default_value": "1.0"
+        }
+      ]
+    },
+    "M_AESM_Field_Ring": {
+      "stats": {
+        "num_vertex_shader_instructions": 318,
+        "num_pixel_shader_instructions": 136,
+        "num_samplers": 3,
+        "num_pixel_texture_samples": 0,
+        "num_vertex_texture_samples": 3
+      },
+      "blend_mode": "<BlendMode.BLEND_TRANSLUCENT: 2>",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "two_sided": true,
+      "scalar_params": [
+        "RingOpacity",
+        "PulseAmplitude",
+        "PulsePeriod",
+        "PulsePhase",
+        "FieldOpacityScale"
+      ],
+      "vector_params": [
+        "RingTint"
+      ],
+      "texture_params": [],
+      "emissive_node": {
+        "node": "MaterialExpressionCustom_0",
+        "inputs": [
+          "UV",
+          "RingTint"
+        ],
+        "code_len": 121
+      },
+      "emissive_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate"
+        },
+        {
+          "class": "MaterialExpressionVectorParameter",
+          "parameter_name": "RingTint",
+          "default_value": "<Struct 'LinearColor' (0x000006C3C2044EF8) {r: 0.212231, g: 0.814847, b: 1.000000, a: 1.000000}>"
+        }
+      ],
+      "opacity_node": {
+        "node": "MaterialExpressionCustom_1",
+        "inputs": [
+          "UV",
+          "RingOpacity",
+          "Time",
+          "PulseAmplitude",
+          "PulsePeriod",
+          "PulsePhase",
+          "FieldOpacityScale"
+        ],
+        "code_len": 248
+      },
+      "opacity_sources": [
+        {
+          "class": "MaterialExpressionTextureCoordinate"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "RingOpacity",
+          "default_value": "0.3400000035762787"
+        },
+        {
+          "class": "MaterialExpressionTime"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulseAmplitude",
+          "default_value": "0.11999999731779099"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulsePeriod",
+          "default_value": "2.4000000953674316"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "PulsePhase",
+          "default_value": "0.0"
+        },
+        {
+          "class": "MaterialExpressionScalarParameter",
+          "parameter_name": "FieldOpacityScale",
+          "default_value": "1.0"
+        }
+      ]
+    },
+    "MI_AESM_Field_RingA": {
+      "parent": "/Game/F36H1_Candidate/M_AESM_Field_Ring.M_AESM_Field_Ring",
+      "RingOpacity": 0.3400000035762787,
+      "RingTint": [
+        0.21223075687885284,
+        0.8148465752601624,
+        1.0,
+        1.0
+      ]
+    },
+    "MI_AESM_Field_RingB": {
+      "parent": "/Game/F36H1_Candidate/M_AESM_Field_Ring.M_AESM_Field_Ring",
+      "RingOpacity": 0.25999999046325684,
+      "RingTint": [
+        0.38132601976394653,
+        0.577580451965332,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "errors": [],
+  "ok": true
+}

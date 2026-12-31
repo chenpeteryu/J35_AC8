@@ -1,0 +1,21 @@
+local function hermite(alpha, first, last, firstSlope, lastSlope)
+    local square = alpha * alpha
+    local cube = square * alpha
+    return (2 * cube - 3 * square + 1) * first
+        + (cube - 2 * square + alpha) * firstSlope
+        + (-2 * cube + 3 * square) * last
+        + (cube - square) * lastSlope
+end
+
+local function rippleEnvelope(age)
+    age = math.max(0, math.min(age, 2.5))
+    local size = hermite(age / 2.5, 0, 1, 0, 2.5 * 1.01658165)
+    local magnitude
+    if age < 0.5 then
+        magnitude = hermite(age / 0.5, 0, 1, 0, -0.5 * 1.20007896)
+    else
+        magnitude = hermite((age - 0.5) / 2, 1, 0, -2 * 1.20007813, 0)
+    end
+    return (1 + 2 * size) / 3, math.max(0, math.min(magnitude, 1))
+end
+

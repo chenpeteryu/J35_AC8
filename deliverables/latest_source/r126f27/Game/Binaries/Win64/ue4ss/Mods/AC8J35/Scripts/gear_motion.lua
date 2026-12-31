@@ -1,0 +1,105 @@
+-- Keep the original gear component evaluating for AC8. Only the independent
+-- J35 renderer follows the deployment ratio, with no donor animation graph.
+return function(load,valid)
+    local states={}
+    local identity={Translation={X=0,Y=0,Z=0},Rotation={X=0,Y=0,Z=0,W=1},Scale3D={X=1,Y=1,Z=1}}
+    local lastDown
+    local function phase(s,a,rate)
+        local now=a:GetGameTimeSinceCreation()
+        local ground=a:IsOnGround()
+        local controlled=a:IsPlayerControlled()
+        if s.hangar==nil then s.hangar=a:GetFullName():find("/Hangar/",1,true)~=nil end
+        if s.hangar then return 1 end
+        if controlled and (ground or rate>0.98) then lastDown=os.clock() end
+        if ground and rate<=0.001 then rate=1 end
+        if not controlled and s.phase==nil and rate<=0.001 and lastDown and os.clock()-lastDown<5 then
+            s.phase=1
+            lastDown=nil
+        end
+        local dt=math.max(0,math.min(0.1,now-(s.time or now)))
+        s.time=now
+        if s.phase==nil or (rate>0.001 and rate<0.999 and math.abs(s.phase-rate)<0.08) then
+            s.phase=rate
+        else
+            local step=dt/(s.duration or (80/30))
+            s.phase=s.phase+math.max(-step,math.min(step,rate-s.phase))
+        end
+        return s.phase
+    end
+    local function sample(s)
+        local a=s.actor
+        local body,on=a.PlaneBodyMesh,a.LandingGearOnMesh
+        if not valid(body) or not valid(on) then return end
+        local rate=1
+        if not s.display then
+            rate=a:GetGearDownRate()
+            if type(rate)~="number" or rate~=rate then return end
+            rate=math.max(0,math.min(1,rate))
+            rate=phase(s,a,rate)
+        end
+        if not valid(s.clip) then
+            local base="/Game/Mods/AC8J35/GearNative/"
+            local mesh=load(base.."SK_J35_GearNative",false)
+            local anim=load(base.."A_J35_Gear_NativeDeploy",false)
+            if not valid(mesh) or not valid(anim) then return end
+            local c=a:AddComponentByClass(StaticFindObject("/Script/Engine.SkeletalMeshComponent"),true,identity,false)
+            assert(valid(c),"gear component unavailable")
+            s.clip=c
+            c:SetVisibility(false,false)
+            c:SetCollisionEnabled(0)
+            assert(c:K2_AttachToComponent(body,FName("None"),0,0,0,false)~=false)
+            c:K2_SetRelativeTransform(identity,false,{},true)
+            c:SetSkeletalMeshAsset(mesh)
+            c:SetAnimationMode(1,true)
+            c:SetAnimation(anim)
+            c:Stop()
+            s.duration=anim:GetPlayLength()
+            s.rate,s.visible=nil,nil
+            print("[AC8J35 gear] independent "..a:GetFullName().."\n")
+        end
+        local off=a.LandingGearOffMesh
+        local visible=body:IsVisible() and not body.bHiddenInGame
+        if rate~=s.rate or (visible and not s.visible) then
+            s.clip:SetPosition(rate*s.duration,false)
+            s.rate=rate
+        end
+        if visible and s.clip.bHiddenInGame then s.clip:SetHiddenInGame(false,false) end
+        if visible~=s.visible or s.clip:IsVisible()~=visible then
+            s.clip:SetVisibility(visible,false)
+            s.visible=visible
+        end
+        if not on.bHiddenInGame then on:SetHiddenInGame(true,false) end
+        if visible and valid(off) and not off.bHiddenInGame then
+            off:SetHiddenInGame(true,false)
+            s.off=off
+        elseif not visible and valid(s.off) then
+            s.off:SetHiddenInGame(false,false)
+            s.off=nil
+        end
+    end
+    local function update(s)
+        if not s.failed then
+            local ok,err=pcall(sample,s)
+            if not ok then
+                s.failed=true
+                print("[AC8J35 gear] fallback "..tostring(err).."\n")
+                if valid(s.clip) then s.clip:SetVisibility(false,false) end
+                if valid(s.off) then s.off:SetHiddenInGame(false,false) end
+                if valid(s.actor.LandingGearOnMesh) then s.actor.LandingGearOnMesh:SetHiddenInGame(false,false) end
+            end
+        end
+    end
+    LoopInGameThreadWithDelay(25,function()
+        for id,s in pairs(states) do
+            if not valid(s.actor) then states[id]=nil else update(s) end
+        end
+    end)
+    return function(actor,display)
+        local id=actor:GetAddress()
+        if not states[id] or not valid(states[id].actor) then
+            states[id]={actor=actor,display=display}
+            update(states[id])
+        end
+        if not states[id].failed then return states[id].clip end
+    end
+end

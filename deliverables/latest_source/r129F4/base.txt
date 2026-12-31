@@ -1,0 +1,10 @@
+using UAssetAPI;
+using UAssetAPI.UnrealTypes;
+using UAssetAPI.Unversioned;
+using UAssetAPI.ExportTypes;
+using UAssetAPI.PropertyTypes.Objects;
+using UAssetAPI.PropertyTypes.Structs;
+var map=new Usmap("E:/AceCombat Programs/DeepSeek's Workspace/ac8_dt_tools/AC8.usmap");
+UAsset Read(string f)=>new UAsset(f,EngineVersion.VER_UE5_4,map);
+var a=Read("registration_staging/Live/Content/Mods/AC8J35/Meshes/SK_J35_Gear.uasset");
+var pw=Read("parallel_development/F36-H1/04_Mounts/SP/ref/Live/Content/Mods/PWMkI/V16/Meshes/SK_PWMkI_Gear.uasset");

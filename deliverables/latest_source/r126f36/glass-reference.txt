@@ -1,0 +1,3 @@
+cache\F34x\Live\Content\Vehicles\Aircraft\PP\PP0016_x40a\Model\SK_PP0016_x40a.uasset ['/Game/Vehicles/Aircraft/Common/Material/Material_Inst/Canopy/MI_Canopy_Inside', '/Game/Vehicles/Aircraft/PP/PP0016_x40a/Materials/Common/MI_PP0016_x40a_Canopy1']
+cache\F34glass\Live\Content\Vehicles\Aircraft\PP\PP0016_x40a\Materials\Common\MI_PP0016_x40a_Canopy1.uasset ['/Game/Vehicles/Aircraft/Common/Material/MP/MP_Canopy_Outside', '/Game/Vehicles/Aircraft/PP/PP0016_x40a/Materials/Common/MI_PP0016_x40a_Canopy1']
+cache\F34glass\Live\Content\Vehicles\Aircraft\PP\PP0021_su57\Materials\Common\MI_PP0021_su57_Canopy1.uasset ['/Game/Vehicles/Aircraft/Common/Material/MP/MP_Canopy_Outside', '/Game/Vehicles/Aircraft/PP/PP0021_su57/Materials/Common/MI_PP0021_su57_Canopy1']

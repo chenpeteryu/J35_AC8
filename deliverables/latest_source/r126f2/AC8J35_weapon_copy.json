@@ -1,0 +1,124 @@
+{
+  "schema": "ac8j35.weapon-copy/1",
+  "project": "AC8J35",
+  "scope": "J-35 三件专属特殊武器的显示文案",
+  "language": {
+    "current": "zh-Hans",
+    "reserved": ["en"],
+    "policy": "构建期本地化：键名与语言无关，每个键在各语言下各有一条文本；构建时选定一种语言，把该语言文本烘焙成字面量写进 DT 行。当前只填 zh-Hans，en 留空待补，切换语言即重新构建。"
+  },
+  "rules": [
+    "显示名（Name/ShortName）为不超过 4 个字母的型号，不翻译。",
+    "型号的中文翻译只允许出现在描述文案内。",
+    "描述不写具体机制、参数、数值与实现逻辑。",
+    "描述为单段纯文本，无换行、无格式符；长度对齐原版一句话体量。"
+  ],
+  "keys": {
+    "name": "Weapon_Name_{id}",
+    "shortName": "WeaponShort_Name_{id}",
+    "description": "Weapon_Description_{id}",
+    "hangarType": "HangarWeaponType_Name_{type}"
+  },
+  "weapons": [
+    {
+      "weapon": "XSWL",
+      "weaponId": 114,
+      "stringId": "xswl",
+      "donorRow": "emlb",
+      "hangarType": "HangarWeaponType_Name_Other",
+      "keys": {
+        "name": "Weapon_Name_xswl",
+        "shortName": "WeaponShort_Name_xswl",
+        "description": "Weapon_Description_xswl"
+      },
+      "setting": {
+        "x": "异质（xeno）光束，等同灵能光束",
+        "sw": "电磁冲击",
+        "l": "激光/光束武器",
+        "fireControl": "现代化火控，精准打击",
+        "limits": "偏转能力有限，无法大离轴命中；此条必须在文案中出现，否则玩家只锁定不对正会打空",
+        "timing": "瞬间命中，但目标越远火控瞄准耗时越长"
+      },
+      "text": {
+        "zh-Hans": {
+          "name": "XSWL",
+          "shortName": "XSWL",
+          "description": "一种基于灵能光束引导的电磁冲击，在现代化火控的辅助下可以精准打击敌方目标，瞬间命中，短促、有力。但发射器偏转有限，难以大离轴命中。"
+        },
+        "en": {
+          "name": null,
+          "shortName": null,
+          "description": null
+        }
+      }
+    },
+    {
+      "weapon": "AESM",
+      "weaponId": 116,
+      "stringId": "aesm",
+      "donorRow": "esm",
+      "hangarType": "HangarWeaponType_Name_Other",
+      "keys": {
+        "name": "Weapon_Name_aesm",
+        "shortName": "WeaponShort_Name_aesm",
+        "description": "Weapon_Description_aesm"
+      },
+      "setting": {
+        "a": "Attack",
+        "esm": "电子对抗",
+        "kind": "超高功率电磁压制模块（防御型）",
+        "effect": "机体附近形成保护屏障，摧毁来袭导弹",
+        "enemyEffect": "进入范围的敌机产生不可逆电路损毁",
+        "matchesImplementation": "aesm_field.lua：球形力场，周期性伤害场内战机，并强制场内敌方导弹自毁"
+      },
+      "text": {
+        "zh-Hans": {
+          "name": "AESM",
+          "shortName": "AESM",
+          "description": "一种超高功率电磁压制模块，能在机体附近形成一道保护屏障，摧毁来袭的导弹，甚至会对进入范围的敌方飞机产生不可逆的电路损毁。"
+        },
+        "en": {
+          "name": null,
+          "shortName": null,
+          "description": null
+        }
+      }
+    },
+    {
+      "weapon": "NUKE",
+      "weaponId": 115,
+      "stringId": "nuke",
+      "donorRow": "lacm",
+      "hangarType": "HangarWeaponType_Name_Atglom",
+      "keys": {
+        "name": "Weapon_Name_nuke",
+        "shortName": "WeaponShort_Name_nuke",
+        "description": "Weapon_Description_nuke"
+      },
+      "setting": {
+        "kind": "核战斗部远程巡航导弹（进攻型）",
+        "note": "核战斗部、远程巡航、大范围毁灭性打击；旁白绰号“高效”"
+      },
+      "text": {
+        "zh-Hans": {
+          "name": "NUKE",
+          "shortName": "NUKE",
+          "description": "核战斗部的远程巡航导弹，可造成大范围毁灭性打击，我们一般称之为“高效”。"
+        },
+        "en": {
+          "name": null,
+          "shortName": null,
+          "description": null
+        }
+      }
+    }
+  ],
+  "notes": [
+    "HUD 短名走的是引擎按 WeaponStringID 拼出的键 WeaponShort_Name_<stringid>，与 DT 行字段无关，必须在运行时改写，否则显示键名。",
+    "DT 行内若直接写键名而不烘焙文本，机库/信息页会显示键名本身（PW MkI 的 HUD 现象与 AC8J35 main.lua:149 均可佐证）。",
+    "本文件只定义文案与键名，不含任何写入实现。",
+    "zh-Hans 文本为首版占位，允许后续整体替换，键名不变。",
+    "en 条目字段保留为 null，补英文时只填值，不改键。",
+    "HUD 武器短名当前由 AC8J35/Scripts/main.lua 直接写死 XSWL/AESM/NUKE，属于独立文本面，若短名走同一语言表需同步处理。"
+  ]
+}

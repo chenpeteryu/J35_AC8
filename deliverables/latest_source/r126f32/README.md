@@ -1,0 +1,12 @@
+# J-35 r126F32 · 2026-12-17
+从 E:\AceCombat Programs\J35_AC8 运行，TEMP、TMP、BLENDER_USER_RESOURCES 指向项目 cache。Game 为完整脚本，依次执行 python -B deliverables/latest_source/r126f32/test.py 和同路径 build_release.py。需要 tools/lua_test 和 archive/r126F31、r126F13 原包与校验。只用用户的专用工具安装完整 ZIP。测试机库、滑跑、收放和座舱盖。日志搜索 AC8J35 gear、ground、canopy。
+
+重烘焙使用 Blender 5.2，先执行 build_native_gear_fbx_units_candidate.py 和 build_rest.py。对项目 J35_AC8_binding_review.blend 执行 bake_closure.py，再执行 export_canopy_lid_fbx.py。UE5.4 在 mesh_cook/Live.uproject 用 -run=pythonscript -script=绝对路径 运行。先备份移出 GearNative 下网格、骨架、动画三个旧资产，依次运行 import_native_gear.py、check_local.py、check_native_gear_contract.py、import_canopy_lid.py、read_lid.py。复制 cache/ue_gear_native_import_report.json 到本目录。对 GearNative、CanopyMotion 目录 Cook Windows，分别覆盖 stage、lid_stage 已有同名文件，保留 ABP 和玻璃。用 tools/retoc-v0.1.5/retoc.exe to-zen --version UE5_4 输入目录 目标utoc 分别生成 gear_container/J35GearNative_P.utoc、lid_container/J35CanopyLid_P.utoc 并 verify。gear_container 下 AC8J35Registration_P.ucas 和 utoc 从 F13 包取，打包脚本逐字节比对。
+
+F32 runtime checks: landing deployment, takeoff retraction, tail stores and shadows after rearm, canopy at 60 FPS, XSWL cleanup after control transfer.
+
+Check the nose panel and both exhausts in mission cinematics, handoff to player, rearm and takeoff. Compare normal gameplay and hangar against F31.
+
+F32: after landing idle for at least 5 minutes, rearm and relaunch. Check UE4SS.log for gear creation stopped and bay sync failures.
+
+F7 prints cached J35 fields from the last normal discovery pass (~1s). No live component scan. Check age and actor path. No nested weapons or unknown actor classes. F6 toggles mount refresh. Preserve UE4SS.log before restarting.

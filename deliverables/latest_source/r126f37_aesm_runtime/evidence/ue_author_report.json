@@ -1,0 +1,123 @@
+{
+  "assets": {
+    "meshes": {
+      "SM_AESM_Ripple_Card": {
+        "extent_cm": [
+          2100.0,
+          0.0,
+          2100.0
+        ],
+        "origin_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material": "/Game/Mods/AESM/FX/M_AESM_Ripple_Runtime.M_AESM_Ripple_Runtime",
+        "slots": 1
+      },
+      "SM_AESM_Field_Sphere": {
+        "extent_cm": [
+          60000.0,
+          60000.0,
+          60000.0
+        ],
+        "origin_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material": "/Game/Mods/AESM/FX/M_AESM_Field_Shell.M_AESM_Field_Shell",
+        "slots": 1
+      },
+      "SM_AESM_Field_Ring": {
+        "extent_cm": [
+          60000.0,
+          60000.0,
+          0.0
+        ],
+        "origin_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material": "/Game/Mods/AESM/FX/MI_AESM_Field_RingA.MI_AESM_Field_RingA",
+        "slots": 1
+      }
+    },
+    "BP_AESM_Field": {
+      "path": "/Game/Mods/AESM/FX/BP_AESM_Field",
+      "generated_class": "/Game/Mods/AESM/FX/BP_AESM_Field.BP_AESM_Field_C",
+      "exists": true
+    },
+    "BP_AESM_Ripple": {
+      "path": "/Game/Mods/AESM/FX/BP_AESM_Ripple",
+      "generated_class": "/Game/Mods/AESM/FX/BP_AESM_Ripple.BP_AESM_Ripple_C",
+      "exists": true
+    },
+    "M_AESM_Ripple": {
+      "exists": true,
+      "scalar": [
+        "Pulse",
+        "RippleSize",
+        "RippleMagnitude",
+        "Opacity",
+        "UvRadialSpan"
+      ],
+      "vector": [
+        "Tint",
+        "TintInner",
+        "InkTint"
+      ],
+      "texture": [
+        "RippleTex"
+      ]
+    },
+    "M_AESM_Ripple_Runtime": {
+      "exists": true,
+      "scalar": [
+        "StartTime",
+        "Opacity",
+        "UvRadialSpan",
+        "SizeScale"
+      ],
+      "vector": [
+        "Tint",
+        "TintInner",
+        "InkTint"
+      ],
+      "texture": [
+        "RippleTex"
+      ]
+    },
+    "M_AESM_Field_Shell": {
+      "exists": true,
+      "scalar": [
+        "ShellOpacity",
+        "PulseAmplitude",
+        "PulsePeriod",
+        "PulsePhase",
+        "FieldOpacityScale"
+      ],
+      "vector": [
+        "ShellTint"
+      ],
+      "texture": []
+    },
+    "M_AESM_Field_Ring": {
+      "exists": true,
+      "scalar": [
+        "RingOpacity",
+        "PulseAmplitude",
+        "PulsePeriod",
+        "PulsePhase",
+        "FieldOpacityScale"
+      ],
+      "vector": [
+        "RingTint"
+      ],
+      "texture": []
+    }
+  },
+  "errors": [],
+  "ok": true
+}

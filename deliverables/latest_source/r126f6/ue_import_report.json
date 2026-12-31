@@ -1,0 +1,35 @@
+{
+  "texture": {
+    "path": "/Game/Mods/PL10/Textures/T_PL10_D.T_PL10_D",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "material": "/Game/Mods/PL10/Materials/M_PL10.M_PL10",
+  "mesh": {
+    "path": "/Game/Mods/PL10/Meshes/SM_PL10.SM_PL10",
+    "dimensions_cm": [
+      304.22926330566406,
+      37.59732246398926,
+      37.597320556640625
+    ],
+    "origin_cm": [
+      -2.6558914184570312,
+      -8.58306884765625e-06,
+      1.9073486328125e-06
+    ],
+    "triangles": 17954,
+    "material_slots": 2,
+    "simple_collision": {
+      "sphere_elems": 0,
+      "box_elems": 0,
+      "convex_elems": 1,
+      "sphyl_elems": 0,
+      "total": 1,
+      "attempts": [
+        "EditorStaticMeshLibrary failed: AttributeError(\"type object 'ScriptingCollisionShapeType' has no attribute 'NDX_CONVEX'\")"
+      ]
+    }
+  }
+}

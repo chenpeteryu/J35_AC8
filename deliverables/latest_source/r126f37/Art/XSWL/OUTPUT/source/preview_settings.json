@@ -1,0 +1,68 @@
+{
+  "candidate_blend": "XSWL_ElectricBeam_F36-H1.blend",
+  "exposure_ev": -0.5,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "dark_world_color": [
+    0.004,
+    0.008,
+    0.015
+  ],
+  "brightness": 1.0,
+  "halo_opacity": 1.0,
+  "bloom": {
+    "type": "Fog Glow",
+    "quality": "High",
+    "threshold": 0.85,
+    "strength": 0.9,
+    "size": 0.8
+  },
+  "stills": {
+    "width": 1720,
+    "height": 360,
+    "samples": 64
+  },
+  "animation": {
+    "width": 1280,
+    "height": 268,
+    "samples": 24,
+    "fps": 24,
+    "frames": 72,
+    "fade_seconds": 3.0,
+    "fade_curve": "smoothstep"
+  },
+  "join": {
+    "width": 1720,
+    "height": 360,
+    "samples": 48,
+    "ortho_side": 335,
+    "ortho_oblique": 306,
+    "closeup_width": 1720,
+    "closeup_height": 520,
+    "closeup_ortho": 48,
+    "closeup_samples": 48
+  },
+  "day_backdrop": {
+    "top": [
+      0.045,
+      0.14,
+      0.36
+    ],
+    "mid": [
+      0.1,
+      0.25,
+      0.49
+    ],
+    "horizon": [
+      0.24,
+      0.37,
+      0.54
+    ],
+    "cloud": [
+      0.4,
+      0.52,
+      0.66
+    ],
+    "cloud_amount": 0.35
+  }
+}

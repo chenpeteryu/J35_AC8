@@ -1,0 +1,23 @@
+{
+  "mesh": "/Game/Mods/AC8XSWL/FX/ElectricBeam/SM_XSWL_ElectricBeam.SM_XSWL_ElectricBeam",
+  "axis": "+X",
+  "pivot_cm": [
+    0,
+    0,
+    0
+  ],
+  "length_cm": 16000.00003281487,
+  "bounds_center_cm": [
+    7999.999983592565,
+    -43.457733154296875,
+    -71.90011596679688
+  ],
+  "material_slots": {
+    "Core": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Core.M_XSWL_Beam_Core",
+    "Halo": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Halo.M_XSWL_Beam_Halo",
+    "Spring": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Spring.M_XSWL_Beam_Spring",
+    "Arc": "/Game/Mods/AC8XSWL/FX/ElectricBeam/M_XSWL_Beam_Arc.M_XSWL_Beam_Arc"
+  },
+  "simple_collision_shapes": 0,
+  "map": "/Game/XSWLBeamPreview/L_XSWL_ElectricBeam"
+}

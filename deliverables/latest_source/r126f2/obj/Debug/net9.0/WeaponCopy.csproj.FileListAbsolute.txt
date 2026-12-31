@@ -1,0 +1,16 @@
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.dll
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.pdb
+E:\AceCombat Programs\J35_AC8\cache\r126f2-tool\WeaponCopy.exe
+E:\AceCombat Programs\J35_AC8\cache\r126f2-tool\WeaponCopy.deps.json
+E:\AceCombat Programs\J35_AC8\cache\r126f2-tool\WeaponCopy.runtimeconfig.json
+E:\AceCombat Programs\J35_AC8\cache\r126f2-tool\WeaponCopy.dll
+E:\AceCombat Programs\J35_AC8\cache\r126f2-tool\WeaponCopy.pdb
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.csproj.AssemblyReference.cache
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.GeneratedMSBuildEditorConfig.editorconfig
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.AssemblyInfoInputs.cache
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.AssemblyInfo.cs
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.csproj.CoreCompileInputs.cache
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.csproj.Up2Date
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\refint\WeaponCopy.dll
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\WeaponCopy.genruntimeconfig.cache
+E:\AceCombat Programs\J35_AC8\deliverables\latest_source\r126f2\obj\Debug\net9.0\ref\WeaponCopy.dll

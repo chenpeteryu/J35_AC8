@@ -1,0 +1,53 @@
+/*
+ * F36-H1 / 02_AESM candidate material source
+ * Material: M_AESM_Ripple (UE 5.4, Surface / Translucent / Unlit / TwoSided)
+ *
+ * Two Custom nodes are used, mirroring the legacy asset:
+ *   RippleRadial  -> Emissive Color (float3)
+ *   RippleOpacity -> Opacity (float1)
+ *
+ * Custom node input pins (names are referenced by the code; the UE candidate
+ * asset uses these pin names, connected to the scalar parameters below):
+ *   UV              float2   TexCoord[0]            (UV.y = radius / 21 m, 0..1)
+ *   Tex             Texture  TextureObjectParameter  (T_AESM_Ripple_Radial)
+ *   Tint            float3   VectorParameter         (linear, default #4CE8FF)
+ *   TintInner       float3   VectorParameter         (linear, default #6FCBFF)
+ *   InkTint         float3   VectorParameter         (linear, default #051729)
+ *   Size            float    ScalarParameter RippleSize (dimensionless envelope 0.333..1)
+ *   Magnitude       float    ScalarParameter RippleMagnitude (envelope 0..1; RippleOpacity node only)
+ *   Pulse           float    ScalarParameter         (default 1)
+ *   Opacity         float    ScalarParameter         (default 1; RippleOpacity node only)
+ *   UvRadialSpan    float    ScalarParameter         (1.0 candidate mesh; 0.049805 legacy mesh)
+ *
+ * Texture data: RGB8 linear, sRGB OFF, Clamp, Bilinear, NoMipmaps.
+ *   R = ring core, G = soft glow, B = dark separation ("ink") mask.
+ * All rows are identical, sampled at V = 0.5.
+ * The UE custom-node texture input is Tex; UE supplies TexSampler automatically,
+ * exactly as in the legacy M_AESM_Ripple asset.
+ */
+
+// ---------------------------------------------------------------------------
+// Custom node 1: RippleRadial -> Emissive Color
+// ---------------------------------------------------------------------------
+float span = max(UvRadialSpan, 0.0001);
+float r = saturate(UV.y / max(Size * span, 0.0001));
+float3 tx = Texture2DSample(Tex, TexSampler, float2(r, 0.5)).rgb;
+float core = tx.r;
+float glow = tx.g;
+float inner = 1.0 - smoothstep(0.40, 0.56, r);
+float3 hot = lerp(Tint, TintInner, inner);
+float3 col = lerp(InkTint, hot, saturate(core * 1.15 + glow * 0.35));
+col *= 0.90 + 0.55 * core;
+return col;
+
+// ---------------------------------------------------------------------------
+// Custom node 2: RippleOpacity -> Opacity
+// ---------------------------------------------------------------------------
+float span = max(UvRadialSpan, 0.0001);
+float r = saturate(UV.y / max(Size * span, 0.0001));
+float3 tx = Texture2DSample(Tex, TexSampler, float2(r, 0.5)).rgb;
+float m = saturate(Magnitude) * saturate(Pulse) * saturate(Opacity);
+float aCore = tx.r * 0.64 * m;
+float aGlow = tx.g * 0.10 * m;
+float aInk  = tx.b * 0.30 * m;
+return 1.0 - (1.0 - aCore) * (1.0 - aGlow) * (1.0 - aInk);

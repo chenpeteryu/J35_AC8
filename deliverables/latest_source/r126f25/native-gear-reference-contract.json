@@ -1,0 +1,807 @@
+{
+  "count": 50,
+  "parent_mismatches": 0,
+  "max_translation_error_cm": 1.1391894783528471,
+  "bones": [
+    {
+      "name": "BN_Body",
+      "expected_parent": "None",
+      "actual_parent": "None",
+      "expected_local_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_local_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "error_cm": 0.0
+    },
+    {
+      "name": "BN_R_LandingGear_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        -172.19900512695312,
+        10.620599746704102,
+        211.53399658203125
+      ],
+      "actual_local_cm": [
+        -172.19894409179688,
+        10.620611190795898,
+        211.53402709960938
+      ],
+      "error_cm": 6.919234141241857e-05
+    },
+    {
+      "name": "BN_R_LandingGear_05",
+      "expected_parent": "BN_R_LandingGear_01",
+      "actual_parent": "BN_R_LandingGear_01",
+      "expected_local_cm": [
+        -14.388734817504883,
+        -0.7732465267181396,
+        -0.5954458117485046
+      ],
+      "actual_local_cm": [
+        -14.389177322387695,
+        -0.7736434936523438,
+        -0.5845354199409485
+      ],
+      "error_cm": 0.010926575067813003
+    },
+    {
+      "name": "BN_R_LandingGear_02",
+      "expected_parent": "BN_R_LandingGear_01",
+      "actual_parent": "BN_R_LandingGear_01",
+      "expected_local_cm": [
+        -0.0004906929098069668,
+        -90.92805480957031,
+        0.0005613335524685681
+      ],
+      "actual_local_cm": [
+        0.0015459060668945312,
+        -90.92805480957031,
+        0.011723160743713379
+      ],
+      "error_cm": 0.01134610601215737
+    },
+    {
+      "name": "BN_R_LandingGear_03",
+      "expected_parent": "BN_R_LandingGear_02",
+      "actual_parent": "BN_R_LandingGear_02",
+      "expected_local_cm": [
+        -4.515758991241455,
+        -7.522235870361328,
+        -17.43431282043457
+      ],
+      "actual_local_cm": [
+        -4.5433349609375,
+        -7.568123817443848,
+        -17.407238006591797
+      ],
+      "error_cm": 0.0599931940868807
+    },
+    {
+      "name": "BN_R_LandingGear_04",
+      "expected_parent": "BN_R_LandingGear_03",
+      "actual_parent": "BN_R_LandingGear_03",
+      "expected_local_cm": [
+        -3.259190320968628,
+        2.2595298290252686,
+        -57.739845275878906
+      ],
+      "actual_local_cm": [
+        -3.689405679702759,
+        2.464275360107422,
+        -57.70554733276367
+      ],
+      "error_cm": 0.4776843479650404
+    },
+    {
+      "name": "BN_R_LandingGear_06",
+      "expected_parent": "BN_R_LandingGear_03",
+      "actual_parent": "BN_R_LandingGear_03",
+      "expected_local_cm": [
+        -22.108638763427734,
+        5.6078267097473145,
+        -46.26465606689453
+      ],
+      "actual_local_cm": [
+        -22.518638610839844,
+        5.416645050048828,
+        -46.08934783935547
+      ],
+      "error_cm": 0.4851631442369757
+    },
+    {
+      "name": "BN_R_Suspension_01",
+      "expected_parent": "BN_R_LandingGear_02",
+      "actual_parent": "BN_R_LandingGear_02",
+      "expected_local_cm": [
+        -0.24432416260242462,
+        -17.509157180786133,
+        -0.7580292224884033
+      ],
+      "actual_local_cm": [
+        -0.28971099853515625,
+        -17.510879516601562,
+        -0.700092077255249
+      ],
+      "error_cm": 0.07361823221467237
+    },
+    {
+      "name": "BN_R_Tire_01",
+      "expected_parent": "BN_R_Suspension_01",
+      "actual_parent": "BN_R_Suspension_01",
+      "expected_local_cm": [
+        -14.990158081054688,
+        -77.06271362304688,
+        35.4823112487793
+      ],
+      "actual_local_cm": [
+        -15.17151165008545,
+        -76.90633392333984,
+        35.743560791015625
+      ],
+      "error_cm": 0.3543939203758263
+    },
+    {
+      "name": "ikHandle4",
+      "expected_parent": "BN_R_Suspension_01",
+      "actual_parent": "BN_R_Suspension_01",
+      "expected_local_cm": [
+        -12.327713966369629,
+        -64.656005859375,
+        -15.193272590637207
+      ],
+      "actual_local_cm": [
+        -12.501015663146973,
+        -64.67390441894531,
+        -14.973919868469238
+      ],
+      "error_cm": 0.2801239962286282
+    },
+    {
+      "name": "BN_R_Suspension_02",
+      "expected_parent": "BN_R_LandingGear_02",
+      "actual_parent": "BN_R_LandingGear_02",
+      "expected_local_cm": [
+        -13.031235694885254,
+        -23.32183837890625,
+        -14.950895309448242
+      ],
+      "actual_local_cm": [
+        -13.09821605682373,
+        -23.33747100830078,
+        -14.867706298828125
+      ],
+      "error_cm": 0.10794053675589191
+    },
+    {
+      "name": "BN_R_Suspension_03",
+      "expected_parent": "BN_R_Suspension_02",
+      "actual_parent": "BN_R_Suspension_02",
+      "expected_local_cm": [
+        -32.51317596435547,
+        0.19432702660560608,
+        0.010326256044209003
+      ],
+      "actual_local_cm": [
+        -32.51353454589844,
+        -0.04135465621948242,
+        -0.11201872676610947
+      ],
+      "error_cm": 0.2655452485337399
+    },
+    {
+      "name": "BN_R_Suspension_04",
+      "expected_parent": "BN_R_Suspension_03",
+      "actual_parent": "BN_R_Suspension_03",
+      "expected_local_cm": [
+        20.893428802490234,
+        24.922517776489258,
+        -0.014229971915483475
+      ],
+      "actual_local_cm": [
+        20.940654754638672,
+        24.881805419921875,
+        0.22958789765834808
+      ],
+      "error_cm": 0.2516643400585752
+    },
+    {
+      "name": "BN_L_LandingGear_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        -172.19883728027344,
+        10.62055778503418,
+        -211.53424072265625
+      ],
+      "actual_local_cm": [
+        -172.19888305664062,
+        10.620569229125977,
+        -211.53424072265625
+      ],
+      "error_cm": 4.718519926778023e-05
+    },
+    {
+      "name": "BN_L_LandingGear_05",
+      "expected_parent": "BN_L_LandingGear_01",
+      "actual_parent": "BN_L_LandingGear_01",
+      "expected_local_cm": [
+        14.388545989990234,
+        0.7732750773429871,
+        0.5955202579498291
+      ],
+      "actual_local_cm": [
+        14.388890266418457,
+        0.775388240814209,
+        0.5846932530403137
+      ],
+      "error_cm": 0.011036667133958811
+    },
+    {
+      "name": "BN_L_LandingGear_02",
+      "expected_parent": "BN_L_LandingGear_01",
+      "actual_parent": "BN_L_LandingGear_01",
+      "expected_local_cm": [
+        0.0,
+        90.92793273925781,
+        2.842170943040401e-14
+      ],
+      "actual_local_cm": [
+        -0.012891769409179688,
+        90.92792510986328,
+        -0.011187195777893066
+      ],
+      "error_cm": 0.017069010694257196
+    },
+    {
+      "name": "BN_L_LandingGear_03",
+      "expected_parent": "BN_L_LandingGear_02",
+      "actual_parent": "BN_L_LandingGear_02",
+      "expected_local_cm": [
+        4.516200542449951,
+        7.522828102111816,
+        17.434412002563477
+      ],
+      "actual_local_cm": [
+        4.496299743652344,
+        7.59543514251709,
+        17.408061981201172
+      ],
+      "error_cm": 0.07976307250219099
+    },
+    {
+      "name": "BN_L_LandingGear_04",
+      "expected_parent": "BN_L_LandingGear_03",
+      "actual_parent": "BN_L_LandingGear_03",
+      "expected_local_cm": [
+        3.259999990463257,
+        -2.259999990463257,
+        57.7400016784668
+      ],
+      "actual_local_cm": [
+        3.6429762840270996,
+        -2.5415916442871094,
+        57.70538330078125
+      ],
+      "error_cm": 0.47661633732881026
+    },
+    {
+      "name": "BN_L_LandingGear_06",
+      "expected_parent": "BN_L_LandingGear_03",
+      "actual_parent": "BN_L_LandingGear_03",
+      "expected_local_cm": [
+        22.10858154296875,
+        -5.608705043792725,
+        46.264427185058594
+      ],
+      "actual_local_cm": [
+        22.40020179748535,
+        -5.90875244140625,
+        46.08646011352539
+      ],
+      "error_cm": 0.45469010568636825
+    },
+    {
+      "name": "BN_L_Suspension_01",
+      "expected_parent": "BN_L_LandingGear_02",
+      "actual_parent": "BN_L_LandingGear_02",
+      "expected_local_cm": [
+        0.24423573911190033,
+        17.509248733520508,
+        0.7576965689659119
+      ],
+      "actual_local_cm": [
+        0.17742443084716797,
+        17.512374877929688,
+        0.7019902467727661
+      ],
+      "error_cm": 0.08704434515348314
+    },
+    {
+      "name": "BN_L_Tire_01",
+      "expected_parent": "BN_L_Suspension_01",
+      "actual_parent": "BN_L_Suspension_01",
+      "expected_local_cm": [
+        14.991004943847656,
+        77.06288146972656,
+        -35.48219299316406
+      ],
+      "actual_local_cm": [
+        14.708284378051758,
+        76.99777221679688,
+        -35.74089431762695
+      ],
+      "error_cm": 0.38871134331257784
+    },
+    {
+      "name": "ikHandle3",
+      "expected_parent": "BN_L_Suspension_01",
+      "actual_parent": "BN_L_Suspension_01",
+      "expected_local_cm": [
+        12.328227043151855,
+        64.65607452392578,
+        15.192876815795898
+      ],
+      "actual_local_cm": [
+        12.11132526397705,
+        64.7476577758789,
+        14.975679397583008
+      ],
+      "error_cm": 0.32032575969760946
+    },
+    {
+      "name": "BN_L_Suspension_02",
+      "expected_parent": "BN_L_LandingGear_02",
+      "actual_parent": "BN_L_LandingGear_02",
+      "expected_local_cm": [
+        13.031631469726562,
+        23.322084426879883,
+        14.950634002685547
+      ],
+      "actual_local_cm": [
+        12.949745178222656,
+        23.419286727905273,
+        14.869685173034668
+      ],
+      "error_cm": 0.15068631352163467
+    },
+    {
+      "name": "BN_L_Suspension_03",
+      "expected_parent": "BN_L_Suspension_02",
+      "actual_parent": "BN_L_Suspension_02",
+      "expected_local_cm": [
+        32.51336669921875,
+        -0.19387809932231903,
+        -0.010176630690693855
+      ],
+      "actual_local_cm": [
+        32.5134391784668,
+        -0.14472174644470215,
+        0.11170710623264313
+      ],
+      "error_cm": 0.13142297214668144
+    },
+    {
+      "name": "BN_L_Suspension_04",
+      "expected_parent": "BN_L_Suspension_03",
+      "actual_parent": "BN_L_Suspension_03",
+      "expected_local_cm": [
+        -20.893136978149414,
+        -24.92205810546875,
+        0.013611914590001106
+      ],
+      "actual_local_cm": [
+        -21.73329734802246,
+        -24.191810607910156,
+        -0.22850750386714935
+      ],
+      "error_cm": 1.1391894783528471
+    },
+    {
+      "name": "BN_F_LandingGear_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        458.7745361328125,
+        4.480053424835205,
+        1.5254437253295339e-13
+      ],
+      "actual_local_cm": [
+        458.7745056152344,
+        4.480016708374023,
+        -9.340792166767642e-05
+      ],
+      "error_cm": 0.00010490214943027088
+    },
+    {
+      "name": "BN_F_LandingGear_02",
+      "expected_parent": "BN_F_LandingGear_01",
+      "actual_parent": "BN_F_LandingGear_01",
+      "expected_local_cm": [
+        -1.3459455175824503e-14,
+        94.72064971923828,
+        1.1368683772161603e-13
+      ],
+      "actual_local_cm": [
+        -0.0034296924713999033,
+        94.720458984375,
+        0.18470478057861328
+      ],
+      "error_cm": 0.18473671843677433
+    },
+    {
+      "name": "BN_F_LandingGear_04",
+      "expected_parent": "BN_F_LandingGear_01",
+      "actual_parent": "BN_F_LandingGear_01",
+      "expected_local_cm": [
+        -2.6508969698583974e-15,
+        65.96375274658203,
+        -16.737600326538086
+      ],
+      "actual_local_cm": [
+        -0.0023887609131634235,
+        65.99626159667969,
+        -16.608901977539062
+      ],
+      "error_cm": 0.13276218041462926
+    },
+    {
+      "name": "BN_F_Steering_01",
+      "expected_parent": "BN_F_LandingGear_01",
+      "actual_parent": "BN_F_LandingGear_01",
+      "expected_local_cm": [
+        -1.268203271966454e-16,
+        89.57862091064453,
+        3.7537896633148193
+      ],
+      "actual_local_cm": [
+        -0.0032434375025331974,
+        89.57113647460938,
+        3.9285058975219727
+      ],
+      "error_cm": 0.17490654408891063
+    },
+    {
+      "name": "BN_F_Suspension_06",
+      "expected_parent": "BN_F_Steering_01",
+      "actual_parent": "BN_F_Steering_01",
+      "expected_local_cm": [
+        2.384185791015625e-07,
+        11.982718467712402,
+        11.163274765014648
+      ],
+      "actual_local_cm": [
+        -0.0016661492409184575,
+        11.950691223144531,
+        11.197538375854492
+      ],
+      "error_cm": 0.0469309734634411
+    },
+    {
+      "name": "BN_F_Suspension_01",
+      "expected_parent": "BN_F_Steering_01",
+      "actual_parent": "BN_F_Steering_01",
+      "expected_local_cm": [
+        6.033865457787373e-15,
+        47.477108001708984,
+        0.2517768442630768
+      ],
+      "actual_local_cm": [
+        -0.006620138883590698,
+        47.47620391845703,
+        0.38774681091308594
+      ],
+      "error_cm": 0.1361340348192515
+    },
+    {
+      "name": "BN_F_Suspension_03",
+      "expected_parent": "BN_F_Suspension_01",
+      "actual_parent": "BN_F_Suspension_01",
+      "expected_local_cm": [
+        -6.714813984689063e-16,
+        2.5814146995544434,
+        -3.978443145751953
+      ],
+      "actual_local_cm": [
+        -0.0003023157187271863,
+        2.5617599487304688,
+        -3.9911060333251953
+      ],
+      "error_cm": 0.023382671926854108
+    },
+    {
+      "name": "BN_F_Suspension_04",
+      "expected_parent": "BN_F_Suspension_03",
+      "actual_parent": "BN_F_Suspension_03",
+      "expected_local_cm": [
+        -3.057723294534612e-16,
+        -9.962406158447266,
+        -11.09333324432373
+      ],
+      "actual_local_cm": [
+        0.0009883921593427658,
+        -10.091278076171875,
+        -10.976303100585938
+      ],
+      "error_cm": 0.1740833209712166
+    },
+    {
+      "name": "BN_F_Suspension_02",
+      "expected_parent": "BN_F_Suspension_01",
+      "actual_parent": "BN_F_Suspension_01",
+      "expected_local_cm": [
+        4.76837158203125e-07,
+        3.325990915298462,
+        -0.3261120915412903
+      ],
+      "actual_local_cm": [
+        -0.0003917266440112144,
+        3.3243484497070312,
+        -0.3425159454345703
+      ],
+      "error_cm": 0.016490540905068986
+    },
+    {
+      "name": "BN_F_Tire_01",
+      "expected_parent": "BN_F_Suspension_02",
+      "actual_parent": "BN_F_Suspension_02",
+      "expected_local_cm": [
+        -2.0415484556254686e-15,
+        36.063114166259766,
+        -21.56713104248047
+      ],
+      "actual_local_cm": [
+        -0.0004211697669234127,
+        36.17272186279297,
+        -21.38282012939453
+      ],
+      "error_cm": 0.21444005504070204
+    },
+    {
+      "name": "BN_F_Suspension_05",
+      "expected_parent": "BN_F_Suspension_02",
+      "actual_parent": "BN_F_Suspension_02",
+      "expected_local_cm": [
+        -4.76837158203125e-07,
+        36.063114166259766,
+        -21.56713104248047
+      ],
+      "actual_local_cm": [
+        -0.0004216466040816158,
+        36.17272186279297,
+        -21.38282012939453
+      ],
+      "error_cm": 0.21444005504070204
+    },
+    {
+      "name": "BN_R_GearCover_02",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        59.99258041381836,
+        -14.140012741088867,
+        179.03045654296875
+      ],
+      "actual_local_cm": [
+        59.992618560791016,
+        -14.140015602111816,
+        179.0304412841797
+      ],
+      "error_cm": 4.118504120195233e-05
+    },
+    {
+      "name": "BN_R_GearCover_03",
+      "expected_parent": "BN_R_GearCover_02",
+      "actual_parent": "BN_R_GearCover_02",
+      "expected_local_cm": [
+        41.54542922973633,
+        2.842170943040401e-14,
+        -2.1316282072803006e-14
+      ],
+      "actual_local_cm": [
+        41.5443000793457,
+        0.0009671449661254883,
+        -0.30566996335983276
+      ],
+      "error_cm": 0.30567357892100944
+    },
+    {
+      "name": "BN_L_GearCover_02",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        59.99258041381836,
+        -14.140012741088867,
+        -179.03045654296875
+      ],
+      "actual_local_cm": [
+        59.9925422668457,
+        -14.140015602111816,
+        -179.0304718017578
+      ],
+      "error_cm": 4.118504120195233e-05
+    },
+    {
+      "name": "BN_L_GearCover_03",
+      "expected_parent": "BN_L_GearCover_02",
+      "actual_parent": "BN_L_GearCover_02",
+      "expected_local_cm": [
+        41.54542922973633,
+        -0.0,
+        0.0
+      ],
+      "actual_local_cm": [
+        41.54429626464844,
+        0.0009477138519287109,
+        0.3055633008480072
+      ],
+      "error_cm": 0.3055668709080964
+    },
+    {
+      "name": "BN_R_GearCover_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        -8.707867622375488,
+        18.226051330566406,
+        253.83047485351562
+      ],
+      "actual_local_cm": [
+        -8.70781421661377,
+        18.226049423217773,
+        253.83047485351562
+      ],
+      "error_cm": 5.343981066178093e-05
+    },
+    {
+      "name": "BN_R_GearCover_04",
+      "expected_parent": "BN_R_GearCover_01",
+      "actual_parent": "BN_R_GearCover_01",
+      "expected_local_cm": [
+        -72.25405883789062,
+        -6.2890400886535645,
+        19.312374114990234
+      ],
+      "actual_local_cm": [
+        -72.2395248413086,
+        -6.434146881103516,
+        19.318958282470703
+      ],
+      "error_cm": 0.14598140132623252
+    },
+    {
+      "name": "BN_L_GearCover_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        -9.307868003845215,
+        18.226051330566406,
+        -253.83047485351562
+      ],
+      "actual_local_cm": [
+        -9.307917594909668,
+        18.226049423217773,
+        -253.83047485351562
+      ],
+      "error_cm": 4.962773067954135e-05
+    },
+    {
+      "name": "BN_L_GearCover_04",
+      "expected_parent": "BN_L_GearCover_01",
+      "actual_parent": "BN_L_GearCover_01",
+      "expected_local_cm": [
+        -72.8526382446289,
+        -6.259514331817627,
+        -19.283525466918945
+      ],
+      "actual_local_cm": [
+        -72.85726928710938,
+        -6.184247016906738,
+        -19.2902889251709
+      ],
+      "error_cm": 0.07571234784284993
+    },
+    {
+      "name": "BN_F_GearCover_05",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        355.51336669921875,
+        46.30096435546875,
+        0.0
+      ],
+      "actual_local_cm": [
+        355.51336669921875,
+        46.300933837890625,
+        -7.578358054161072e-05
+      ],
+      "error_cm": 8.169745194510217e-05
+    },
+    {
+      "name": "BN_F_LandingGear_03",
+      "expected_parent": "BN_F_GearCover_05",
+      "actual_parent": "BN_F_GearCover_05",
+      "expected_local_cm": [
+        -1.1580643941629803e-13,
+        -5.121852397918701,
+        -2.8614845275878906
+      ],
+      "actual_local_cm": [
+        0.00030976347625255585,
+        -5.141277313232422,
+        -2.8264293670654297
+      ],
+      "error_cm": 0.040078517532613614
+    },
+    {
+      "name": "BN_F_GearCover_04",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        481.1564636230469,
+        45.18348693847656,
+        34.0
+      ],
+      "actual_local_cm": [
+        481.15643310546875,
+        45.18344497680664,
+        33.99989700317383
+      ],
+      "error_cm": 0.00011532757917656688
+    },
+    {
+      "name": "BN_F_GearCover_03",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        481.15643310546875,
+        45.18665313720703,
+        -34.0
+      ],
+      "actual_local_cm": [
+        481.15643310546875,
+        45.18661117553711,
+        -34.00010299682617
+      ],
+      "error_cm": 0.0001112165812462864
+    },
+    {
+      "name": "BN_F_GearCover_02",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        573.76171875,
+        46.95382308959961,
+        30.608503341674805
+      ],
+      "actual_local_cm": [
+        573.76171875,
+        46.95376968383789,
+        30.60838508605957
+      ],
+      "error_cm": 0.00012975579339366875
+    },
+    {
+      "name": "BN_F_GearCover_01",
+      "expected_parent": "BN_Body",
+      "actual_parent": "BN_Body",
+      "expected_local_cm": [
+        573.76171875,
+        46.95382308959961,
+        -30.608503341674805
+      ],
+      "actual_local_cm": [
+        573.76171875,
+        46.953773498535156,
+        -30.608625411987305
+      ],
+      "error_cm": 0.0001317590029843944
+    }
+  ]
+}

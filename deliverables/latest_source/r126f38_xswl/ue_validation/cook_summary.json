@@ -1,0 +1,63 @@
+{
+  "engine": "5.4.4-35576357+++UE5+Release-5.4",
+  "cook_dir": "/Game/Mods/AC8XSWL/FX/ElectricBeam",
+  "success_line": "Success - 0 error(s), 1 warning(s)",
+  "errors": 0,
+  "warnings": 1,
+  "material_compile_lines": [
+    "[2026.12.18-08.39.52:469][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Spring in PCD3D_SM5, Default, SM5, Game (DDC key hash: cb98580a7a38039f648a8cdd34318a89b7cae0d7), compiling.",
+    "[2026.12.18-08.39.52:625][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Halo in PCD3D_SM5, Default, SM5, Game (DDC key hash: 3e34b099904cacd3f084376662eeba1291cb7908), compiling.",
+    "[2026.12.18-08.39.52:635][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Core in PCD3D_SM5, Default, SM5, Game (DDC key hash: c0ce27b8995043a4cb097dd95879974fe9076592), compiling.",
+    "[2026.12.18-08.39.52:697][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Arc in PCD3D_SM5, Default, SM5, Game (DDC key hash: 9452db0d833db40e907566537247c53730171681), compiling.",
+    "[2026.12.18-08.40.29:198][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Halo in PCD3D_SM6, Default, SM6, Game (DDC key hash: c0217acb85d9a09975951e14df12a092bc013283), compiling.",
+    "[2026.12.18-08.40.29:202][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Core in PCD3D_SM6, Default, SM6, Game (DDC key hash: 3f6428fdf96bacab31359455cd41e94d14a5aeba), compiling.",
+    "[2026.12.18-08.45.00:101][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Spring in PCD3D_SM6, Default, SM6, Game (DDC key hash: 262f9086bd459fdb84d0bfb86a73b2ae36b01d51), compiling.",
+    "[2026.12.18-08.46.46:268][  0]LogMaterial: Display: Missing cached shadermap for M_XSWL_Beam_Arc in PCD3D_SM6, Default, SM6, Game (DDC key hash: 050315596c45456521388de48f4d6b792926eb21), compiling."
+  ],
+  "material_compile_errors": [],
+  "cooked_packages_reported": 463,
+  "cooked_asset_files": {
+    "M_XSWL_Beam_Arc.uasset": {
+      "bytes": 2832,
+      "sha256": "905f5fa4838e2d83d52757369cf022f9ba3d371db6cd70a3c6855d24306a1e8f"
+    },
+    "M_XSWL_Beam_Arc.uexp": {
+      "bytes": 165431,
+      "sha256": "5b6d68a83637abbe20edc79cad3574bfb22806f78deb2402ba5a5ba2ccea119f"
+    },
+    "M_XSWL_Beam_Core.uasset": {
+      "bytes": 2822,
+      "sha256": "307944ecb4a717734fd1c01ebffacd78833b71aefbcce3cfb8b36e415cb5914a"
+    },
+    "M_XSWL_Beam_Core.uexp": {
+      "bytes": 163473,
+      "sha256": "8b74d5e21620909925ec016846279e0ff3a7e8d26ce885b8fce617fdae1f7403"
+    },
+    "M_XSWL_Beam_Halo.uasset": {
+      "bytes": 2772,
+      "sha256": "d62f2c0fa91387fe63d8c740d8228d0910871522b9e396648eefaeae5995035d"
+    },
+    "M_XSWL_Beam_Halo.uexp": {
+      "bytes": 161865,
+      "sha256": "87deb22c4ded26439577e14dc7a2deab6931352d3b6f99ca5abb72c7bcc2d531"
+    },
+    "M_XSWL_Beam_Spring.uasset": {
+      "bytes": 2849,
+      "sha256": "086b3cb4187cc0b15509c1042de7b16e4739343678b2ec15632ff34fd49effe0"
+    },
+    "M_XSWL_Beam_Spring.uexp": {
+      "bytes": 164281,
+      "sha256": "2b9a5e5ea5c7a4605b4a637aaade330c3979f1e64a9048983a1398378dfc8364"
+    },
+    "SM_XSWL_ElectricBeam.uasset": {
+      "bytes": 3105,
+      "sha256": "6a507a69be6682bff438fb10759115a3034ea7df4896527e6c5d56f8c12a4f1a"
+    },
+    "SM_XSWL_ElectricBeam.uexp": {
+      "bytes": 1427137,
+      "sha256": "a742f9fa6d465d5ddea54c17398c91da78fa32b11d5bdb08d25c9226b4728ad7"
+    }
+  },
+  "cook_log_bytes": 859660,
+  "cook_log_sha256": "848566d20dd72b53d490ca753861312b59f7f60ec590df19519189a2e7f1ec83"
+}
